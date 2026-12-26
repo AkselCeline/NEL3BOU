@@ -1,0 +1,44 @@
+body[data-color=benna]{--ink:#073836;--stage:#043a3b;--beam:#e7823c;--lime:#ffce62;--tint:#ffa848;--wall:#032d30}
+[data-color=benna] .hero .pitch h1{width:fit-content;font-family:"Arial Black","Segoe UI",sans-serif;font-weight:1000;letter-spacing:-.045em;transform:rotate(-3deg) skew(-4deg);text-shadow:0 .036em #fdab31,0 .07em #d96216,0 .1em #9c2c14,0 .15em .16em #041b17}
+body[data-color=benna] .hero .pitch h1{font-size:clamp(61px,7.65vw,116px);color:#fff3cb;margin-block:12px 25px}
+.benna .spine:before{content:'BENNA';text-align:center;line-height:1;background:none;color:#ffe5a0;font:900 7cqw "Arial Black",sans-serif;text-shadow:0 .55cqw #eb682c}
+.benna .back3{background:var(--side) url(/benna-back.webp) center/100% 100%}
+.benna .back3>*{display:none}
+.benna .card3:nth-child(1){--skin:url(/benna2.webp)}
+.benna .card3:nth-child(2){--skin:url(/benna1.webp)}
+.benna .card3:nth-child(3){--skin:url(/benna0.webp)}
+#products .benna.product-art{background-image:linear-gradient(90deg,#003d3d7a,transparent),url(/cuisine.webp)}
+.display .benna .front3{background:var(--skin) center/100% 100%}
+.display .benna .box3{transform:rotateX(var(--x)) rotateY(var(--y)) rotateZ(-5deg)}
+.display .benna .fan{left:60%;top:46%;scale:.86}
+#regles[data-style=benna]{background:radial-gradient(ellipse at 74% 40%,#106464,#082929 76%)}
+.chef .testcard{width:min(100%,454px);max-width:100%;background:#fff6e2;color:#04383a;transform:none;padding:22px;border-radius:26px;box-shadow:6px 6px #ffbd55,11px 12px #a54127}
+.chef .orderPic,.chef .need,.chef .pantry,.chef .guest{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:7px}
+.chef .orderPic img{width:38%;max-width:139px;mix-blend-mode:multiply}
+.chef .orderPic{margin:10px auto}
+.chef .testcard h3{margin:0;font:700 26px Georgia;color:#ad3d1c}
+.chef .orderPic bdi{font-size:21px;font-weight:bold}
+.chef .testcard p,.chef .testcard strong{font-size:15px;line-height:1.45;margin:12px auto}
+.chef .need span,.chef .pantry span{display:grid;justify-items:center;gap:3px;font-size:11px}
+.chef .need img,.chef .pantry img,.chef .guest img{height:45px;mix-blend-mode:multiply}
+.chef .guest{border-block:1px solid #93442950;padding:5px 0}
+#sample.chef .btn{display:inline-flex}.chef .pantry button{background:#ffdf98;padding:6px;border-radius:12px;min-width:72px}
+.chef .pantry button:disabled{opacity:.42}
+.chef .btn{font-size:14px;padding:10px 12px;margin:4px 0;min-height:43px}
+@media(min-width:1051px){
+ #products:has(>.product:nth-child(6):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}
+ #products:has(>.product:nth-child(6):last-child) .product h3{font-size:clamp(22px,2.1vw,30px)}
+ #products:has(>.product:nth-child(6):last-child) .product .btn{padding-inline:10px;font-size:14px}
+ body #switcher button,.rules #tabs button{flex-basis:133px;gap:9px;padding:9px;font-size:13px}
+}
+@media(max-width:840px){
+ .chef .testcard{padding:14px 10px}
+ .chef .need{gap:4px}
+ .chef .need img,.chef .pantry img{height:36px}
+ .chef .need span,.chef .pantry span{font-size:10px}
+}
+@media(max-width:740px){
+ body[data-color=benna] .hero .pitch h1{font-size:clamp(50px,14vw,76px);margin:10px 0}
+ .hero .display .benna .fan{top:43%;scale:.78}
+ body #switcher button,.rules #tabs button{flex-basis:48px}
+}

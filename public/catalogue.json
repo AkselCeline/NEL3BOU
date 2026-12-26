@@ -1,0 +1,334 @@
+{
+  "products": [
+    {
+      "id": "original",
+      "name": "KORAA Original",
+      "players": "4 à 12",
+      "time": "15 à 25 min",
+      "count": 180,
+      "style": "original",
+      "price": 2200,
+      "stock": 20,
+      "active": true,
+      "description": "Quiz en darija, mimes et mots interdits. À ton capitaine de trancher avant la fin du chrono.",
+      "rules": [
+        [
+          "Deux équipes · زوج فرق",
+          "De 2 à 6 par équipe. Préparez un chrono, un crayon et une feuille de score. Chaque équipe dispose d’un seul Double. Mélangez séparément les 48 Dzair, 48 Monde et 84 Défi. ⟡ كل فرقة فيها من زوج لستّة. وجّدو كرونو وقلم وورقة السكور. عند كل فرقة دوبل واحد. خلّطو كل رزمة وحدها، 48 دزاير و48 عالم و84 تحدّي."
+        ],
+        [
+          "Première partie ? · أول مرّة؟",
+          "Pour le mode Découverte, gardez uniquement les questions « Au choix » dans Dzair et Monde. Gardez tous les défis. En mode classique, jouez avec les trois piles complètes. ⟡ فطريقة التعلّم خلّيو غير الأسئلة اللّي فيها زوج اختيارات في دزاير والعالم. خلّيو كامل التحدّيات. فالعادية العبو بالرزمات كاملين."
+        ],
+        [
+          "Quatre manches · ربعة جولات",
+          "Tirez au sort l’équipe qui commence. Dans chaque manche, les deux équipes attaquent une fois chacune. Inversez l’ordre à chaque manche. Le plus de buts après huit attaques gagne. ⟡ ديرو القرعة على شكون يبدا. فكل جولة كل فرقة تهجم مرّة. بدّلو شكون يبدا فكل جولة. بعد ثمن هجمات يربح اللّي ماركا كثر."
+        ],
+        [
+          "Une attaque, trois cartes · هجمة بثلاث كارطات",
+          "Toujours une Dzair, une Monde puis un Défi. Choisissez un capitaine pour répondre et un meneur pour faire deviner. Changez les rôles à chaque nouvelle attaque de votre équipe. ⟡ ديما كارطة دزاير، بعدها العالم ومن بعد التحدّي. خيّرو كابتن يجاوب وواحد يخلّي الفرقة تحزر. بدّلو الأدوار مع كل هجمة جديدة تاعكم."
+        ],
+        [
+          "Quiz – 20 s par carte · 20 ثانية لكل سؤال",
+          "Un adversaire lit toute la consigne sans la solution, puis lance le chrono. Discutez. Seule la première réponse définitive du capitaine compte. Pour « Chkoun ana ? », identifiez le club ou le joueur. Pour « Au choix », donnez une des deux options. ⟡ واحد من الخصم يقرا السؤال كامل بلا جواب، ومن بعد يبدا الوقت. تشاورو، نحسبو غير أول جواب نهائي تاع الكابتن. في «شكون أنا؟» اعرفو النادي ولا اللّاعب. كي يكونو زوج اختيارات خيّرو واحد."
+        ],
+        [
+          "Les bonnes réponses · الأجوبة المقبولة",
+          "Acceptez un nom de famille sans ambiguïté, un surnom reconnu ou la bonne réponse dans une autre langue. Pour les défis, une formulation équivalente et précise suffit. ⟡ اقبلو اللقب إذا كان واضح، اسم شهرة معروف ولا الجواب الصحيح بلغة أخرى. فالتحدّي يكفي المعنى يكون صحيح ودقيق."
+        ],
+        [
+          "Mime – 30 s · تمثيل بلا هدرة",
+          "Le meneur lit en secret. Son équipe a autant d’essais qu’elle veut. Mimez sans son, sans bouger les lèvres, sans écrire, dessiner ni montrer d’objet. Une infraction annule le défi. ⟡ اللّي يمثّل يقرا وحدو. الفريق يقدر يجرّب قدّ ما يحب. بلا صوت، بلا ما تحرّك شفايفك، لا كتابة لا رسم وما تورّي حتى حاجة. إذا خالفت يروح التحدّي."
+        ],
+        [
+          "Mots interdits – 30 s · كلمات ممنوعة",
+          "Même principe, mais décrivez à voix haute. Aucun geste, aucune épellation. Interdiction de dire la cible, ses dérivés ou les mots interdits, même traduits. Si vous dérapez, zéro. ⟡ هنا فسّر بالهدرة والفرقة تحزر. ما تديرش إشارات وما تهجّيش الحروف. ممنوع تقول الجواب، كلمة من نفس الأصل ولا الكلمات الممنوعة حتى لو تترجمهم. الغلطة بصفر."
+        ],
+        [
+          "Un but ou zéro · بيت ولا والو",
+          "Une réussite vaut 1 but. Passe, erreur ou temps écoulé valent zéro. Pas de vol de point. Défaussez chaque carte dans sa pile et inscrivez le résultat. ⟡ كل جواب صحيح ببيت. إذا فوّتّو، غلطتو ولا كمل الوقت تاخذو صفر. الخصم ما يديش النقطة. حطّو كل كارطة وحدها مع المستعمل تاع رزمتها واكتبو النتيجة."
+        ],
+        [
+          "Le Double · الدوبل",
+          "Une fois par équipe, dites « Double » avant de voir la carte. Réussite = 2 buts en tout. Échec = 0. Le joker est dépensé dans les deux cas. Maximum de 13 buts par équipe. ⟡ مرّة لكل فرقة قولو «دوبل» قبل ما تشوفو الكارطة. إذا نجحتو زوج بيوت فالمجموع، وإلا صفر. الدوبل يروح فالحالتين. الماكسيموم 13 بيت للفرقة."
+        ],
+        [
+          "Litige ou pile vide · خلاف ولا رزمة فارغة",
+          "Carte ambiguë, fausse ou révélée par erreur ? Écartez-la, notez son numéro et remplacez-la dans la même pile. Gardez le Double. Pile vide ? Annoncez-le et mélangez sa défausse sans les cartes contestées. Sans carte valide, suspendez pour correction. ⟡ كارطة غالطة، ماشي واضحة ولا بانت بالغلط؟ نحّيوها وسجّلو رقمها وبدّلوها من نفس الرزمة. الدوبل يبقى. كي تفرغ رزمة قولوها وخلّطو المستعمل بلا كارطات الخلاف. ما بقات حتى وحدة صالحة؟ حبسو حتى تصلحو."
+        ],
+        [
+          "Égalité – tirs au but · التعادل والبيلانتيات",
+          "Une question différente par équipe dans la même pile, 10 s chacune, sans Double. Commencez par Dzair. Terminez la paire avant de comparer. Toujours à égalité ? Continuez avec Monde puis alternez. Notez les tirs à part. ⟡ كل فريق يدي سؤال مختلف من نفس الرزمة. عشر ثواني لكل واحد بلا دوبل. ابداو بدزاير وكمّلو الزوج قبل ما تقارنو. إذا تعادلتو زيدو بالعالم ومن بعد بدّلو كل مرّة. سجّلو البيلانتيات وحدهم."
+        ]
+      ]
+    },
+    {
+      "id": "houma",
+      "name": "KORAA Houma",
+      "players": "2 à 6",
+      "time": "10 à 15 min",
+      "count": 9,
+      "style": "houma",
+      "price": 890,
+      "stock": 20,
+      "active": true,
+      "description": "Annonce ton geste, cache ta tactique et fais rugir le Virage. Un duel de bluff, sans dé ni quiz.",
+      "rules": [
+        [
+          "Répartissez les neuf cartes",
+          "Deux équipes de 1 à 3 joueurs. Chacune prend trois tactiques et une carte Virage. Placez le mémo au centre. Tirez au sort la première attaque."
+        ],
+        [
+          "Traversez quatre étapes",
+          "Alger, Oran, Constantine et Annaba. À chaque étape, alternez quatre attaques, deux par équipe. Inversez le premier attaquant à chaque étape et changez de porte-parole à chaque duel."
+        ],
+        [
+          "Annoncez votre coup",
+          "Petit pont, centre ou frappe ? L’attaque annonce une tactique et peut bluffer. Les deux camps posent une carte face cachée, puis la dévoilent ensemble. Même numéro, la défense arrête le tir. Numéros différents, l’attaque marque. Reprenez vos cartes."
+        ],
+        [
+          "Faites monter le Virage",
+          "Tournez votre carte Virage de 90° à chaque arrêt. À deux arrêts, vous gagnez une relance. Après une attaque bloquée, vous pouvez retourner le Virage pour rejouer immédiatement cette attaque. La défense garde son arrêt. Une seule relance par équipe."
+        ],
+        [
+          "Gagnez la finale",
+          "Additionnez les buts des quatre étapes. À égalité, jouez une attaque par équipe sans Virage. Poursuivez par paires jusqu’à la victoire."
+        ]
+      ]
+    },
+    {
+      "id": "mercato",
+      "name": "KORAA Mercato",
+      "players": "2 à 6",
+      "time": "25 à 40 min",
+      "count": 72,
+      "style": "mercato",
+      "price": 2900,
+      "stock": 20,
+      "active": true,
+      "description": "Prends la présidence du club. Mise en secret, négocie avec tes rivaux et gagne le championnat en quatre journées.",
+      "rules": [
+        [
+          "Montez vos clubs",
+          "De 2 à 6 présidents autour de la table. Chaque club reçoit 12 crédits fictifs, deux juniors permanents (chacun avec 2 en attaque et 2 en défense) inscrits sur sa fiche et trois tactiques différentes. Les juniors ne se vendent pas. Mélangez séparément les 36 joueurs et les 18 Coulisses. Tirez au sort le premier capitaine. Prévoyez du papier et un crayon par club."
+        ],
+        [
+          "Ouvrez la journée",
+          "Jouez quatre journées. À partir de la deuxième, chaque club touche 3 crédits en début de journée. Retournez une carte Coulisses commune. Son texte prime sur la règle habituelle pour cette journée seulement. Si personne ne remplit sa condition, continuez. Les crédits et transferts acquis restent définitifs."
+        ],
+        [
+          "Misez en secret",
+          "Exposez un joueur par club au centre. Chacun note en secret un seul numéro de joueur et une mise entière de 1 à son solde disponible, ou passe. Révélez ensemble. Par joueur, la meilleure offre valide gagne. À égalité, priorité au capitaine puis dans le sens horaire. Seuls les gagnants paient la banque. Défaussez les invendus."
+        ],
+        [
+          "Négociez pendant 60 secondes",
+          "Annoncez vos prix, bluffez et négociez. Chaque club peut conclure un seul accord avec un autre club. Vendez une recrue contre des crédits ou échangez une recrue contre une autre, avec appoint possible. Accord à haute voix, paiement immédiat en crédits entiers. Aucun prêt, aucune dette. Soldes et effectifs restent publics."
+        ],
+        [
+          "Choisissez vos titulaires",
+          "Alignez deux joueurs, juniors compris, face visible. Le capitaine choisit en premier, puis on tourne dans le sens horaire. Additionnez leurs attaques A et leurs défenses D. Gardez les autres sur le banc. Posez chacun une tactique face cachée et retournez-les ensemble. Cette carte sert en attaque et en défense."
+        ],
+        [
+          "Jouez les deux duels",
+          "Journées 1 et 3, attaquez votre voisin de gauche et défendez contre celui de droite. Inversez le sens aux journées 2 et 4. À deux, ciblez toujours le même adversaire. Pressing bat Relance courte, qui bat Bloc bas, qui bat Pressing. Pour chaque tir, la tactique gagnante ajoute 3 au seul total de son club utilisé dans ce duel. Même tactique, aucun bonus."
+        ],
+        [
+          "Comptez les buts",
+          "Résolvez un tir par club. L’attaque doit dépasser strictement la défense adverse pour marquer un but. Sinon, arrêt. Comparez votre but marqué et votre but encaissé, même face à deux voisins différents. Une victoire vaut 3 points, un nul 1 et une défaite 0. Reprenez vos trois tactiques, gardez vos recrues et passez le brassard au voisin de gauche."
+        ],
+        [
+          "Décrochez le titre",
+          "Après quatre journées, le plus grand total de points gagne. À égalité, comparez les différences de buts, puis les crédits restants. Si l’égalité persiste, partagez le titre."
+        ]
+      ]
+    },
+    {
+      "id": "excuses",
+      "style": "excuses",
+      "name": "1000 EXCUSES",
+      "count": 200,
+      "players": "4 à 12",
+      "time": "15 à 30 min",
+      "price": 1800,
+      "stock": 20,
+      "active": true,
+      "description": "Un mariage sans invitation, une poule, un taxi et WhatsApp. Tu as 30 secondes pour nous faire avaler ton histoire.",
+      "rules": [
+        [
+          "Le principe · واش نديرو؟",
+          "De 4 à 12, inventez une excuse qui explique la situation. Le plus grand total de points gagne. Avant de jouer, choisissez ensemble la formule de la page 3. ⟡ من ربعة لثناش، كل واحد يلقالنا سبّة تفسّر واش صرا. يربح اللّي يجمع نقاط كثر. قبل ما تبداو خيّرو طريقة اللعب فالصفحة الثالثة."
+        ],
+        [
+          "Trois piles · ثلاث رزمات",
+          "Mélangez séparément les 80 situations violettes, les 100 mots jaunes et les 20 défis rouges. Préparez un chrono, du papier et un crayon. Mélangez la défausse si une pile se vide. ⟡ خلّطو كل رزمة وحدها. 80 موقف بالموف، 100 كلمة بالصفر و20 تحدّي بالحمر. وجّدو كرونو وورقة وقلم. كي تفرغ رزمة عاودو خلّطو كارطاتها اللّي لعبتو بيهم."
+        ],
+        [
+          "Qui commence ? · شكون يبدا؟",
+          "Tirez au sort la première personne, puis tournez dans le sens des aiguilles d’une montre. Le voisin de gauche gère le temps et coche les mots. En duo, ce rôle revient au duo suivant. ⟡ ديرو القرعة على اللّي يبدا، ودورو مع عقارب الساعة. اللّي على اليسار يشدّ الوقت ويعلّم على الكلمات. فالثنائيات، الزوج اللّي من بعد يشدّ الوقت."
+        ],
+        [
+          "Une situation et trois mots · موقف وثلاث كلمات",
+          "Lisez les quatre cartes et gardez-les visibles dans l’ordre tiré. Une situation gêne quelqu’un ? Remplacez-la sans demander pourquoi. Tout est imaginaire. Darija, français ou mélange des deux. ⟡ اقراو الربعة كارطات وخلّيوهم باينين بالترتيب. إذا الموقف حرّج واحد بدّلوه بلا ما تسقسيو علاش. الحكاية من الخيال. اهدرو بالدارجة، بالفرونسي ولا خلّطوهم."
+        ],
+        [
+          "30 s pour convaincre · ثلاثين ثانية باش تقنعهم",
+          "Reliez les trois mots à votre excuse avant la sonnerie. Pluriels et versions imprimées acceptés. Une liste ne compte pas. Même si vous oubliez un mot, jouez le défi. ⟡ دخّل الثلاث كلمات فالحجّة قبل ما يرنّ الكرونو. الجمع والزوج لغات مقبولين. ما تسردهمش وحدهم. حتى إذا نسيت كلمة دير التحدّي."
+        ],
+        [
+          "Un imprévu de 15 s · تحدّي في 15 ثانية",
+          "Retournez le premier défi. Lisez-le et préparez le témoin ou la question avant de lancer les 15 s. Le public intervient seulement si la carte le demande. ⟡ اقلب أول تحدّي واقراه. وجّد الشاهد ولا السؤال قبل ما تبدا الـ15 ثانية. الجمهور يدخل غير كي تطلب الكارطة."
+        ],
+        [
+          "1 point pour les mots · نقطة للكلمات",
+          "Le chronométreur tranche. Les trois mots placés dans le récit à temps valent 1 point. Sinon, zéro. Un mot ajouté pendant le défi ne rattrape pas un oubli. ⟡ اللّي يشدّ الوقت يحكم. إذا دخلت الكلمات الثلاثة فالحكاية فالوقت تربح نقطة، وإلا صفر. كلمة تقولها فالتحدّي ما تعوّضش اللّي نسيتها."
+        ],
+        [
+          "1 point pour le public · نقطة من الجمهور",
+          "Tout le public vote, y compris le témoin et le chronométreur. Le narrateur ou le duo s’abstient. Fermez les yeux. Pouce levé si le récit et le défi convainquent, baissé sinon. Figez les votes puis ouvrez les yeux. Plus de la moitié de oui vaut 1 point, même avec un mot oublié. Égalité = 0. ⟡ غير الجمهور يصوّت، حتى الشاهد والموقّت. غمّضو عينيكم. اللّي قنعاتو الحكاية مع التحدّي يطلّع صبعو، والباقي يهبّطوه. ثبّتو يديكم وحلّو عينيكم. كثر من النص نعم تزيد نقطة حتى لو نقصت كلمة. التعادل بصفر."
+        ],
+        [
+          "Classique · العادية",
+          "À 4 ou 5, faites trois tours par personne. De 6 à 12, faites-en deux. Après chaque tour, défaussez les cartes et notez de 0 à 2 points. Additionnez à la fin. ⟡ إذا كنتو ربعة ولا خمسة كل واحد يلعب ثلاث مرّات. من ستّة لثناش كل واحد يلعب مرّتين. بعد كل دور نحّيو الكارطات واكتبو من صفر لزوج نقاط. اجمعو فاللّخر."
+        ],
+        [
+          "Express – environ 10 min · خفيفة في حوالي 10 دقايق",
+          "De 4 à 6, faites un seul tour chacun avec le défi. De 7 à 12, faites un seul tour chacun sans défi. Votez sur l’histoire seule dans ce cas. ⟡ من ربعة لستّة دور واحد لكل واحد بالتحدّي. من سبعة لثناش دور واحد بلا تحدّي وصوّتو على الحكاية وحدها."
+        ],
+        [
+          "Duo – 4, 6, 8, 10 ou 12 · زوج بزوج",
+          "Formez des binômes. L’un raconte avec les trois mots, l’autre relève le défi. Deux tours par duo, rôles inversés au second. Chacun des autres joueurs vote. Un score commun par duo. ⟡ ديرو زوج بزوج. واحد يحكي بالثلاث كلمات والآخر يدير التحدّي. زوج أدوار لكل ثنائي، بدّلو الأدوار فالثاني. كل واحد من الجمهور يصوّت وحدو. النقاط للزوج مع بعض."
+        ],
+        [
+          "Finale des ex æquo · الفينال كي تتعادلو",
+          "En cas d’égalité en tête, révélez une situation et trois mots communs. Chaque finaliste ou duo a 15 s, sans défi. Comptez les mots intégrés, de 0 à 3. Le meilleur gagne. Si nécessaire, partagez le titre. ⟡ إذا تعادلتو فالمرتبة اللولة، اسحبو نفس الموقف ونفس الثلاث كلمات للمتأهّلين كامل. كل واحد ولا ثنائي عندو 15 ثانية بلا تحدّي. احسبو من صفر لثلاثة كلمات دخلو فالحكاية. الأكثر يربح، وإذا تعادلتو تقاسمو اللقب."
+        ]
+      ]
+    },
+    {
+      "id": "el3ers",
+      "style": "el3ers",
+      "name": "EL 3ERS",
+      "players": "2 à 8",
+      "time": "20 à 30 min",
+      "price": 2900,
+      "count": 54,
+      "stock": 20,
+      "active": true,
+      "description": "Khalti débarque avec 30 invités de plus. Six imprévus, huit pièces et toute la famille à convaincre. Qui mettra le feu à la piste ?",
+      "rules": [
+        [
+          "Le but · الهدف",
+          "Après six imprévus, le clan le plus avancé gagne. Les pièces ne servent à départager les clans qu’à la fin. ⟡ بعد ستّة مفاجآت، يربح اللّي وصل بعيد. القطع يفرّقو بيناتكم غير كي تتعادلو فاللّخر."
+        ],
+        [
+          "De 2 à 8 joueurs · من زوج لثمانية",
+          "Formez 2 à 4 clans de 1 ou 2. Chacun prend un personnage différent, son pion, ses cartes A, B, C et 8 pièces visibles. Pions au centre, sur le 0. ⟡ ديرو من زوج لربعة عايلات، كل وحدة فيها واحد ولا زوج. كل عايلة تدي شخصية مختلفة، البيون تاعها، الحروف الثلاثة و8 قطع باينين. حطّو البيونات فالوسط فالصفر."
+        ],
+        [
+          "Les six piles · ستّة رزمات",
+          "Triez les 36 situations par étape et mélangez chaque pile. Gardez les 2 mémos, le reste des 36 pièces et un chrono à portée de main. Une seule carte par étape. ⟡ فرّقو الـ36 موقف على حساب المرحلة وخلّطو كل رزمة وحدها. خلّيو زوج كارطات المعاونة، باقي القطع والكرونو قدّامكم. اسحبو كارطة وحدة فكل مرحلة."
+        ],
+        [
+          "À deux clans · كي تكونو زوج عايلات",
+          "Mélangez les trois lettres d’un clan inutilisé et posez-en une sans la voir. Cette invitée joue à chaque étape. Elle compte pour les lettres partagées, sans payer ni avancer. Remélangez les trois à chaque tour. ⟡ خلّطو حروف عايلة ما تلعبش وحطّو واحد مقلوب. هذي ضيفة تحسبو حرفها مع حروفكم، ما تخلّص ما تتقدّم. عاودو خلّطو الثلاثة قبل كل دور."
+        ],
+        [
+          "30 secondes pour négocier · ثلاثين ثانية هدرة",
+          "Le dernier arrivé lit le problème, les trois solutions, leurs prix et le bonus. Passez la lecture à gauche au tour suivant. Négociez ou bluffez. Ni prêt, ni cadeau. ⟡ اللّي جا لخر يقرا المشكل والحلول الثلاثة، السومة والبونيس. الدور الجاي يقرا اللّي على يسارو. تقدروا تفاوضو وتبلوفيو، بلا سلف وبلا هدايا."
+        ],
+        [
+          "Cachez, puis révélez · خبّيو ومن بعد ورّيو",
+          "En duo, décidez à voix basse. Posez une lettre face cachée. Retournez tout ensemble, invitée comprise. Yasmine peut réduire son prix avant le paiement. Sans assez de pièces, passez à A. ⟡ إذا كنتو زوج تشاورو بالشوية. حطّو حرف مقلوب واقلبو كامل مع بعض حتى الضيفة. ياسمين تقدر تنقّص السومة قبل الخلاص. اللّي ما يكفيهش الصرف يرجع للحرف A."
+        ],
+        [
+          "Payez et comparez · خلّصو وقارنو",
+          "Versez le prix jaune à la réserve. A vaut 1 case, B en vaut 2 et C en vaut 3. Seul sur votre lettre finale ? Ajoutez 1 case. Appliquez ensuite le bonus de la situation et les pouvoirs. ⟡ ردّو السومة اللّي فالدائرة الصفرا للصندوق. الحرف A بخانة، B بزوج وC بثلاثة. إذا كنت وحدك على حرفك زيد خانة. من بعد طبّقو بونيس الموقف والقدرات."
+        ],
+        [
+          "Avancez une seule fois · تقدّمو مرّة وحدة",
+          "Suivez les flèches. Atteindre ou dépasser 5, 10 ou 15 rapporte 1 pièce par seuil franchi. Chaque clan garde au plus 8 pièces après tous les gains. Plusieurs pions peuvent partager une case. Reprenez vos lettres. ⟡ تبعو السهام. كي توصل ولا تفوت 5 ولا 10 ولا 15، خوذ قطعة على كل وحدة دزت عليها. بعد الربح خلّي عندك 8 قطع بالزايد. تقدرو تكونو فنفس الخانة. رجّعو حروفكم."
+        ],
+        [
+          "Le bas de la carte · تحت فالكارطة",
+          "Le bonus concerne seulement la lettre indiquée. Une pièce ● vient de la réserve. Une étoile ★ ajoute une case. B « à plusieurs » exige au moins une autre lettre B, même celle de l’invitée. ⟡ البونيس غير للحرف المكتوب. الدائرة قطعة من الصندوق والنجمة خانة زايدة. باش تربح مع الجماعة لازم واحد آخر يختار B حتى لو كانت الضيفة."
+        ],
+        [
+          "Faites le spectacle · ديرو الجوّ",
+          "Si la carte le propose, improvisez une phrase de vocal sans téléphone, prenez une pose ou tapez un rythme. Chaque clan concerné a 10 s. Un geste suffit pour gagner l’étoile. On peut passer sans la gagner. ⟡ إذا الكارطة طلبت، قلّد ڤوكال بجملة بلا تيليفون، دير بوز ولا صفّق بالميزان. كل عايلة معنيّة عندها 10 ثواني. يكفي تديرها باش تزيد خانة. تقدر تفوّت بلا بونيس."
+        ],
+        [
+          "Un pouvoir par partie · قدرة مرّة فاللعبة",
+          "Retournez le personnage après usage. Yasmine paie 2 de moins sur C à la tessdira ou au cortège. Samir récupère 2 pièces sur B ou C partagé. Zohra ajoute 1 case sur une lettre partagée. Rachid récupère 2 pièces sur A. ⟡ اقلب الشخصية كي تستعمل قدرتها. ياسمين تنحّي زوج من ثمن C فالتصديرة ولا الكورتيج. سمير يردّ زوج قطع إذا شارك B ولا C. زهرة تزيد خانة كي تشارك حرفها. رشيد يردّ زوج قطع مع A."
+        ],
+        [
+          "Le bouquet · البوكي",
+          "Arrêtez les pions à 24, même en cas de dépassement. Jouez les six étapes. À égalité de cases, le clan qui a le plus de pièces gagne. Encore à égalité ? Victoire partagée. ⟡ حبّسو البيونات في 24 حتى إذا زاد الحساب. كمّلو الست مراحل. كي تتعادلو يربح اللّي عندو قطع كثر. إذا بقيتو كيف كيف تربحو مع بعض."
+        ]
+      ]
+    },
+    {
+      "id": "benna",
+      "style": "benna",
+      "name": "BENNA",
+      "players": "2 à 5",
+      "time": "20 à 30 min",
+      "price": 1800,
+      "count": 108,
+      "stock": 20,
+      "active": true,
+      "description": "Le couscous est presque prêt. Qui te donnera ses pois chiches ? Négocie au marché, régale les invités et décroche le titre de chef de la famille.",
+      "rules": [
+        [
+          "Le défi · التحدّي",
+          "De 2 à 5 cuistots. Gagne le plus de points avec tes plats et tes invités. Les symboles sont des familles de jeu, pas des recettes complètes. ⟡ من زوج لخمسة طيّابين. جمع كثر نقاط بالأطباق والضياف. الرموز غير للّعبة، ماشي وصفات كاملة."
+        ],
+        [
+          "La table · الطابلة",
+          "Mélange chaque famille de cartes séparément. Donne 3 ingrédients à chacun, en main secrète. Retourne au centre 5 ingrédients pour le marché, 4 plats et 2 invités. Laisse les autres en pioches séparées. ⟡ خلّط كل نوع وحدو. مدّ لكل واحد 3 مكوّنات يخبّيهم. حطّ في الوسط 5 مكوّنات للسوق و4 أطباق وزوج ضياف باينين. خلّي باقي الرزمات مقلوبين."
+        ],
+        [
+          "Les manches · الدورات",
+          "À 2 ou 3, joue 6 manches. À 4, joue 5 manches. À 5, joue 4 manches. Prépare autant d’imprévus au hasard, range les autres. Le dernier qui a fait la vaisselle commence. ⟡ زوج ولا ثلاثة يلعبو 6 دورات، ربعة يلعبو 5، وخمسة يلعبو 4. حضّر قدّهم مفاجآت بالزهر ونحّي الباقي. آخر واحد غسل الماعن يبدا."
+        ],
+        [
+          "La surprise · المفاجأة",
+          "Retourne 1 imprévu au début de la manche. Il modifie la règle pour tous. Chacun joue une fois dans le sens des aiguilles d’une montre. À la manche suivante, le voisin de gauche du premier commence. ⟡ اقلب مفاجأة في أوّل الدورة. حكمها على الجميع. كل واحد يلعب مرّة مع عقارب الساعة. الدورة الجاية يبدا اللّي على يسار اللّي بدا."
+        ],
+        [
+          "Au marché · في السوق",
+          "Prends 2 ingrédients visibles, un par un. Remplace aussitôt chaque carte prise. Si la pioche est vide, mélange la défausse des ingrédients pour la refaire. ⟡ دي زوج مكوّنات باينين، وحدة بوحدة. عوّض كل ورقة في بلاصتها. كي تفرغ الرزمة، خلّط المكوّنات المستعملة وعاود استعملهم."
+        ],
+        [
+          "On troque ? · نبدّلو؟",
+          "Après le marché, fais au plus 1 offre en 15 secondes. Montre 1 ingrédient et demande un autre symbole. Choisis parmi les volontaires et échangez 1 contre 1. Même en cas de refus, tu peux servir. ⟡ بعد السوق، عندك عرض واحد في 15 ثانية. ورّي مكوّن واطلب رمز آخر. خيّر واحد من اللّي قبلو وبدّل ورقة بورقة. حتى لو يرفضو، تقدر تقدّم طبقك."
+        ],
+        [
+          "À table ! · بالصّحة!",
+          "Tu peux servir 1 plat visible. Défausse 1 ingrédient par symbole, même répété. Une cocotte remplace 1 symbole. Maximum 1 remplacement par plat, imprévu compris. Garde le plat et révèle le suivant. ⟡ تقدر تقدّم طبق واحد باين. حطّ مكوّن لكل رمز حتى لو تعاود. القدرة تعوّض رمز واحد. تبديل واحد برك في الطبق حتى مع المفاجأة. خلّي الطبق عندك واقلب اللّي بعدو."
+        ],
+        [
+          "Le coup de main · وقفة معاك",
+          "Garde la carte reçue à part. Si tu l’utilises pour ce plat, ton partenaire pioche 1 ingrédient caché. Sinon garde-la sans bonus. Aucun échange ne coûte de tour. ⟡ خلّي ورقة التبدال وحدها. إذا استعملتها في هاد الطبق، صاحبك يجبد مكوّن مقلوب. وإلّا خلّيها بلا بونيس. التبدال ما يضيّعش دورك."
+        ],
+        [
+          "Un invité ravi · الضيف فرحان",
+          "Prends au plus 1 invité visible dont le symbole est imprimé sur le plat servi, même si tu as joué un joker. Il vaut 2 points. Remplace-le si possible. ⟡ دي ضيف واحد برك إذا الرمز تاعو مرسوم على الطبق، حتى لو لعبت جوكر. تربح زوج نقاط. عوّض الضيف إذا بقى."
+        ],
+        [
+          "Fin du tour · نهاية الدور",
+          "Si tu ne sers rien, tu peux remplacer 1 plat en le glissant sous sa pile. À la fin de chaque tour, tous gardent au plus 6 ingrédients et défaussent le surplus. ⟡ إذا ما قدّمت والو، تقدر تبدّل طبق واحد وتحطّو تحت الرزمة. في آخر كل دور، كل واحد يخلّي 6 مكوّنات على الأكثر وينحّي الزايد."
+        ],
+        [
+          "Le menu · المينو",
+          "Après la dernière manche, additionne les points des plats et 2 par invité. Ajoute 2 une seule fois si tu as au moins un salé et un sucré. Les ingrédients restants ne valent rien. ⟡ كي تسالي آخر دورة، اجمع نقاط الأطباق وزيد زوج لكل ضيف. زيد زوج مرّة وحدة إذا عندك مالح وحلو. المكوّنات الباقية ما يتحسبوش."
+        ],
+        [
+          "Qui gagne ? · شكون ربح؟",
+          "Le plus grand total gagne. En cas d’égalité, le plus d’invités départage, puis partagez la victoire. ⟡ يربح اللّي جمع كثر نقاط. كي تتعادلو، يربح اللّي عندو كثر ضياف. إذا بقيتو كيف كيف تربحو مع بعض."
+        ]
+      ]
+    }
+  ],
+  "demo": true,
+  "preview": true
+}

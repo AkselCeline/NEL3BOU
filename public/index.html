@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr" data-preview><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#082c32"><link rel="preload" as="image" href="/cuisine.webp"><title>NEL3BOU · Jeux de société algériens</title>
+<link rel="icon" href="/nel3bou.svg"><link rel="stylesheet" href="/style.css"><script defer src="/shared.js"></script><link rel="stylesheet" href="/showcase.css"><script defer src="/showcase.js"></script><link rel="stylesheet" href="/mariage.css"><script defer src="/pions.js"></script><script defer src="/fete.js"></script><script defer src="/extrait.js"></script><script defer src="/mariage.js"></script><link rel="stylesheet" href="/scene.css"><script defer src="/scene.js"></script><link rel="stylesheet" href="/benna.css"><script defer src="/benna.js"></script><script defer src="/store.js"></script></head>
+<body>
+<header class="nav"><div class="wrap bar">
+<a class="word" href="#accueil" aria-label="NEL3BOU Accueil"><img src="/nel3bou.svg" alt="NEL3BOU"></a>
+<nav><a href="#accueil">Accueil</a><a href="#jeux">Les jeux</a><a href="#plateau" class="elLink" hidden>Plateau 3D</a><a href="#regles">Règles du jeu</a><a href="#livraison">Livraison</a></nav>
+<div class="cluster"><button data-action="history" class="quiet track" title="Mes commandes" aria-label="Mes commandes"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M2 7 12 2l10 5v10l-10 5-10-5ZM2 7l10 5 10-5M12 12v10M7 4.5l10 5v5"/></svg>Mes commandes</button><button class="basket" data-action="basket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16l1 14H3L4 7Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg>Panier <b id="badge">0</b></button>
+<button class="menu quiet" aria-label="Menu" aria-expanded="false" data-action="menu">☰</button></div></div>
+<div class="mobile-links" hidden><a href="#accueil">Accueil</a><a href="#jeux">Les jeux</a><a href="#plateau" class="elLink" hidden>Plateau 3D</a><a href="#regles">Règles du jeu</a><a href="#livraison">Livraison</a><button data-action="history">Mes commandes</button></div></header>
+<main id="accueil">
+<section class="hero"><div class="landscape" aria-hidden="true"></div><div class="fireflies" aria-hidden="true"></div>
+<div class="wrap intro">
+<div class="pitch">
+<div class="eyebrow"><svg viewBox="0 0 30 20" width="27" height="18" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><path fill="#068359" d="M0 0h15v20H0z"/><path fill="#d61935" d="M19 4a6.8 6.8 0 1 0 0 12 5.9 5.9 0 1 1 0-12M17 7l1.2 2H21l-2.1 1.5.8 2.5L17 11.6l-2 .9.6-2-2-1.5h2.5z"/></svg>Jeux de société algériens</div>
+<h1 aria-live="polite">À toi <em>de jouer</em></h1>
+<p class="darija" dir="rtl" lang="ar-DZ">واش نلعبو اليوم؟</p>
+<p class="lead">Des jeux en français et en darija pour toute la famille.</p>
+<div class="specs"></div><div class="calls"><a class="btn lime" href="#jeux">Découvrir les jeux</a><a class="btn clear" href="#regles"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.7" fill="none"/><path d="m10 7 7 5-7 5z" fill="currentColor"/></svg>Comment jouer ?</a></div>
+</div>
+<div class="showroom"><div id="display" class="display" aria-label="Boîte de jeu en trois dimensions" tabindex="0"></div>
+<div class="hero-controls"><div class="tools3"><button data-action="rotate" class="rotate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M19 9c-10-6-25 5-12 8 10 3 19-4 12-8m0 0-4 1m4-1-2-4"/></svg>Vue 360°</button><button class="peek" data-action="peek">Voir les cartes</button><div id="chromePeek"></div></div></div>
+</div></div>
+<div class="reel" role="group" aria-label="Choisir le jeu en vitrine" hidden><div class="wrap reelRow">
+<button type="button" class="step" data-action="step:-1" aria-label="Jeu précédent"><svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg></button>
+<div id="switcher"></div>
+<button type="button" class="step" data-action="step:1" aria-label="Jeu suivant"><svg viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></svg></button>
+</div></div></section>
+<div class="notice" id="notice" hidden></div>
+<section id="jeux" class="wrap section"><div class="section-top"><div><div class="cap">La collection</div><h2>Choisis ton jeu</h2></div><p>Un couscous à servir, un mariage à organiser ou un derby à gagner.</p></div><div class="grid" id="products"></div></section>
+<section id="plateau" hidden></section>
+<section class="rules" id="regles"><div class="wrap section"><div class="cap">À toi de jouer</div><h2>Les règles du jeu</h2><div id="tabs" role="group" aria-label="Choisir les règles"></div><div class="guideTop"></div><div class="rulegrid"><div id="how"></div><div id="sample" tabindex="-1"></div></div></div></section>
+<section class="wrap section" id="livraison"><div class="cap">Infos pratiques</div><h2>Livraison et paiement</h2><div id="faq"></div></section>
+</main><footer><div class="wrap bar"><img src="/nel3bou.svg" alt="NEL3BOU" width="105"><small>Jeux de société · Algérie</small><button class="quiet" data-action="history">Mes commandes</button></div></footer>
+<dialog id="drawer" aria-label="Commande"></dialog><div class="toast" role="status" hidden></div></body></html>
