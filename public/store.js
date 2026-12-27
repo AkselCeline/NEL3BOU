@@ -11,9 +11,9 @@ const drawerTitle=(t,body)=>{
  drawer.scrollTop=0
 }
 function model(p,hero=false){
- return `<div class="stage3 ${p.style}" style="--skin:url(/${p.style}.webp);--side:${p.style==='benna'?'#03403f':p.style==='el3ers'?'#03383b':p.style==='excuses'?'#6324b6':p.style==='mercato'?'#411d84':p.style==='houma'?'#943411':'#073829'}">
+ return `<div class="stage3 ${p.style}" style="--skin:url(/${p.style}.webp);--side:${p.style==='wach'?'#261890':p.style==='souk'?'#a92d13':p.style==='benna'?'#03403f':p.style==='el3ers'?'#03383b':p.style==='excuses'?'#6324b6':p.style==='mercato'?'#411d84':p.style==='houma'?'#943411':'#073829'}">
  <div class="box3"><div class="face3 front3"></div><div class="face3 spine left3"></div><div class="face3 spine right3"></div><div class="face3 top3"></div><div class="face3 bottom3"></div>
- <div class="face3 back3">${p.style==='excuses'?'<b class="exLogo">1000 EXCUSES</b>':'<img src="/logo.svg" alt="KORAA">'}<strong dir="rtl" lang="ar-DZ">${collections[p.style].slogan}</strong><b>${esc(p.name)}</b><span>${p.count} cartes<br>${esc(p.players)} joueurs<br>${esc(p.time)}</span></div></div>
+ <div class="face3 back3">${['wach','souk'].includes(p.style)?'<b>NEL3BOU</b>':p.style==='excuses'?'<b class="exLogo">1000 EXCUSES</b>':'<img src="/logo.svg" alt="KORAA">'}<strong dir="rtl" lang="ar-DZ">${collections[p.style].slogan}</strong><b>${esc(p.name)}</b><span>${p.count} cartes<br>${esc(p.players)} joueurs<br>${esc(p.time)}</span></div></div>
  ${p.style==='el3ers'?'<div class="elStage"><div class="elBoard"></div><img src="/pion2.webp" alt=""><img src="/pion0.webp" alt=""><img src="/pion1.webp" alt=""><img src="/pion3.webp" alt=""></div>':'<div class="fan"><i class="card3"></i><i class="card3"></i><i class="card3"></i></div>'}</div>`
 }
 const display=$('#display')
@@ -54,7 +54,7 @@ function duel(n){
 function rules(id){
  const p=product(id);if(!p)return
  gameMenu($('#tabs'),'rules',p)
- const illustrated=['benna','original','excuses','el3ers'].includes(id)
+ const illustrated=['wach','souk','benna','original','excuses','el3ers'].includes(id)
  $('#how').innerHTML=p.rules.map(([t,s],i)=>{
   if(!s.includes(' ⟡ '))return faq(t,s,i===0)
   const [fr,dz]=s.split(' ⟡ '),[title,arab]=t.split(' · ')
@@ -64,6 +64,7 @@ function rules(id){
  clearInterval(clock)
  if(id==='excuses')content=exPreview()
  if(id==='benna')content=bennaChallenge()
+ if(id==='wach'||id==='souk')content=duoStart(id)
  $('#sample').classList.toggle('chef',id==='benna')
  if(id==='el3ers')content=weddingDemo(true)
  $('#sample').classList.toggle('weddingSample',id==='el3ers')
@@ -94,7 +95,7 @@ function render(){
  tiltProducts();revealStore()
  if(shop.preview){
   document.querySelectorAll('[data-action="history"],a[href="/admin"]').forEach(el=>el.hidden=true)
-  $('#faq').innerHTML=faq('Puis-je commander ?','Les jeux sont en phase d’essai. Prépare ton panier pour comparer les prix. Aucune commande ni aucun paiement ne sera envoyé.',true)+faq('Dans quelles langues joue-t-on ?','Les notices illustrées de BENNA, EL 3ERS, 1000 EXCUSES et KORAA Original sont disponibles en français et en darija.')
+  $('#faq').innerHTML=faq('Puis-je commander ?','Les jeux sont en phase d’essai. Prépare ton panier pour comparer les prix. Aucune commande ni aucun paiement ne sera envoyé.',true)+faq('Dans quelles langues joue-t-on ?','Les notices illustrées de Wach Teqsed ?, Souk, BENNA, EL 3ERS, 1000 EXCUSES et KORAA Original sont disponibles en français et en darija.')
   return
  }
  $('#faq').innerHTML=faq('Combien coûte la livraison ?','Le tarif de base est de '+amount(shop.delivery)+'. Indique ta wilaya dans le panier pour connaître le montant applicable à ton adresse.',true)+
@@ -174,6 +175,7 @@ async function statusView(key){
  }
 }
 const actions={
+ duo:duoAction,
  cook:bennaPick,offer:bennaTrade,serve:bennaServe,recipe:bennaStart,
  step:stepGame,language:languageGuide,tryGame:()=>{$('#sample').focus({preventScroll:true});$('#sample').scrollIntoView({block:'center'})},
  person,turnPawn,boardZoom,planWedding,wedVote,wedNext,wedPower,
@@ -202,7 +204,7 @@ document.addEventListener('click',async e=>{
 })
 drawer.addEventListener('close',()=>{releaseGallery();document.body.appendChild($('.toast'));drawer.innerHTML=''})
 function mercatoLink(){
- if(['#benna','#houma','#original'].includes(location.hash)&&product(location.hash.slice(1))){show(location.hash.slice(1));rules(active.id);window.scrollTo(0,0)}
+ if(['#wach','#souk','#benna','#houma','#original'].includes(location.hash)&&product(location.hash.slice(1))){show(location.hash.slice(1));rules(active.id);window.scrollTo(0,0)}
  if(location.hash==='#el3ers'&&product('el3ers')){show('el3ers');rules('el3ers');window.scrollTo(0,0)}
  if(location.hash==='#excuses'&&product('excuses')){show('excuses');rules('excuses');window.scrollTo(0,0)}
  if(!product('mercato'))return

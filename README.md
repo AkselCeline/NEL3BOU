@@ -1,6 +1,6 @@
 # NEL3BOU · نلعبو
 
-Vitrine de six jeux algériens. BENNA propose trois tours guidés et une notice illustrée en français et en darija.
+Vitrine de huit jeux algériens. Ouvrez `/#wach` ou `/#souk` pour essayer les deux nouveaux jeux et consulter leurs notices bilingues. BENNA propose trois tours guidés et une notice illustrée en français et en darija.
 
 ## Exécuter
 

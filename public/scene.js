@@ -13,7 +13,7 @@ function symbol(key){
  return `<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${symbols[key]}"/></svg>`
 }
 const orderedGames=()=>{
- const order=p=>p.id==='benna'?-1:p.id==='el3ers'?0:p.id==='excuses'?1:2
+ const order=p=>p.id==='benna'?-1:p.id==='el3ers'?0:p.id==='excuses'?1:p.id==='wach'?2:p.id==='souk'?3:4
  return [...products].sort((a,b)=>order(a)-order(b))
 }
 function gameMenu(node,action,current){
@@ -43,7 +43,7 @@ function stageGame(p){
  $('.showroom').hidden=false
  $('#regles').hidden=false
  gameMenu($('#switcher'),'show',p)
- const decor={benna:'cuisine',el3ers:'terrasse',excuses:'salon'}[p.style]||'stade'
+ const decor={wach:'salon',souk:'terrasse',benna:'cuisine',el3ers:'terrasse',excuses:'salon'}[p.style]||'stade'
  const bg=$('.landscape')
  if(bg.dataset.decor!==decor){
   bg.dataset.decor=decor

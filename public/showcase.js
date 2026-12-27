@@ -1,6 +1,8 @@
 'use strict'
 // La vitrine 3D fonctionne aussi sans réseau ni outils de développement.
 const collections={
+ wach:{title:'Wach Teqsed ?',slogan:'واش تقصد؟ نعرفك من صوتك!',kind:'Voix et déduction',names:['C’est bon','En bas','En avance']},
+ souk:{title:'Souk',slogan:'السوق · شكون الشاطر فالسومة؟',kind:'Troc et stratégie',names:['Oranges','Dattes','Olives']},
  benna:{title:'BENNA',slogan:'البنّة · شكون يطيّب خير؟',kind:'Cuisine et troc',names:['Couscous','Yemma','Les cousins']},
  el3ers:{title:'EL 3ERS',slogan:'العرس · شكون يدير أحلى عرس؟',kind:'Plateau et bluff',names:['Imprévu','Choix','Personnage']},
  original:{title:'Original',slogan:'شكون يفهم في البالون؟',kind:'Quiz et mimes',names:['Dzair','Monde','Défi']},
@@ -12,7 +14,7 @@ let mounted
 function showcase(p){
  const info=collections[p.style]
  document.body.dataset.color=p.style
- $('.pitch h1').innerHTML=p.id==='el3ers'?'<span>EL</span> <em>3ERS</em>':p.id==='excuses'?'1000 <em>Excuses</em>':p.name.startsWith('KORAA ')?'Koraa <em>'+esc(p.name.slice(6))+'</em>':esc(p.name)
+ $('.pitch h1').innerHTML=p.id==='wach'?'<span>Wach</span> <em>Teqsed ?</em>':p.id==='el3ers'?'<span>EL</span> <em>3ERS</em>':p.id==='excuses'?'1000 <em>Excuses</em>':p.name.startsWith('KORAA ')?'Koraa <em>'+esc(p.name.slice(6))+'</em>':esc(p.name)
  $('.pitch .darija').textContent=info.slogan
  $('.pitch .lead').textContent=p.description
  $('.pitch .calls').innerHTML=btn('add:'+p.id,p.stock?symbol('bag')+'Ajouter · '+amount(p.price):'Épuisé','btn lime',p.stock?'':'disabled')+btn('guide:'+p.id,symbol('play')+'Comment jouer ?','btn clear')
@@ -23,7 +25,7 @@ function releaseGallery(){if(mounted){mounted();mounted=null}}
 function preview(id){
  const p=product(id)
  if(!p)return
- const backs={benna:['b-dos0','b-dos1','b-dos2'],el3ers:['el-dos0','el-dos1','el-dos2'],excuses:['ex-s','ex-m','ex-d'],original:['green','blue','orange'],houma:['dribble','centre','frappe'],mercato:['merc-j','merc-c','merc-t']}[p.style]
+ const backs={wach:Array(3).fill('wach-dos'),souk:Array(3).fill('souk-dos'),benna:['b-dos0','b-dos1','b-dos2'],el3ers:['el-dos0','el-dos1','el-dos2'],excuses:['ex-s','ex-m','ex-d'],original:['green','blue','orange'],houma:['dribble','centre','frappe'],mercato:['merc-j','merc-c','merc-t']}[p.style]
  const items=collections[p.style].names.map((alt,i)=>({src:'/'+(p.style==='excuses'?['ex-s-face','ex-m-face','ex-d-face'][i]:p.style+i)+'.webp',alt,href:'#apercu-'+i}))
  releaseGallery()
  drawerTitle(p.name,`<div class="gallery">

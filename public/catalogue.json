@@ -327,6 +327,82 @@
           "Le plus grand total gagne. En cas d’égalité, le plus d’invités départage, puis partagez la victoire. ⟡ يربح اللّي جمع كثر نقاط. كي تتعادلو، يربح اللّي عندو كثر ضياف. إذا بقيتو كيف كيف تربحو مع بعض."
         ]
       ]
+    },
+    {
+      "id": "wach",
+      "name": "Wach Teqsed ?",
+      "players": "3 à 8",
+      "time": "10 à 20 min",
+      "count": 36,
+      "style": "wach",
+      "price": 1250,
+      "stock": 20,
+      "active": true,
+      "description": "« Rani l’taht ! » Devant la porte ou encore en pyjama ? Dis la même phrase avec le bon ton et fais deviner ton intention.",
+      "rules": [
+        [
+          "Préparez la partie · وجّدوا رواحكم",
+          "Mélangez les 36 cartes. Prenez une pièce, du papier et un stylo. Le dernier arrivé commence. Chacun joue une fois par manche, vers la gauche. ⟡ خلّطو ٣٦ كارطة. جيبو قطعة نقدية وورقة وستيلو. اللّي جا لخر يبدا، ودورو على اليسار. كل واحد يلعب مرّة فالدورة."
+        ],
+        [
+          "Deux sens possibles · زوج معاني",
+          "Montre la carte. Lisez la phrase et les deux intentions. Lance la pièce en secret sous ta main. Face donne A, pile donne B. Garde-la cachée pour vérifier le vote. ⟡ ورّي الكارطة واقراو الجملة والزوج معاني. ارمي القطعة وخبّيها تحت يدك. الوجه هو A والظهر هو B. خلّيها مخبّية حتّى يصوّتو."
+        ],
+        [
+          "Fais passer le message · وصّل المعنى",
+          "Dis la phrase une seule fois en darija ou en français. Joue avec la voix et le visage. Pas de geste des mains, de mot ajouté ou de code entre joueurs. ⟡ قول الجملة مرّة وحدة بالدارجة ولا بالفرونسي. العب بصوتك ووجهك. ما تحرّكش يديك وما تزيد حتّى كلمة. ممنوع تتّافقو على إشارة."
+        ],
+        [
+          "Votez ensemble · صوّتو مع بعض",
+          "À trois, les autres montrent en même temps 1 doigt pour A ou 2 pour B. Dévoile la pièce. Chaque bonne réponse vaut 1 point. Tu marques 1 point si au moins la moitié des autres trouvent. ⟡ كي توصلو لثلاثة، الباقي يورّيو صبع لـ A ولا زوج لـ B مع بعض. اكشف القطعة. كل واحد صاب يربح نقطة. ونتا تربح نقطة إذا النصّ ولا كثر صابو."
+        ],
+        [
+          "Un exemple à quatre · مثال بأربعة",
+          "« Tu arrives tôt ! » Tu tires B et tu le dis en soupirant. Deux sur trois devinent que le match est fini. Ces deux joueurs et toi gagnez chacun 1 point. ⟡ «بكّرت اليوم!» طاحلك B وقلتها وانت تتنهّد. زوج من ثلاثة فهمو بلّي الماتش خلص. تربح نتا وهما نقطة لكل واحد."
+        ],
+        [
+          "Qui gagne ? · شكون يربح؟",
+          "Défausse la carte. Après 3 manches complètes, le plus haut score gagne. En cas d’égalité, les premiers partagent la victoire. ⟡ حطّ الكارطة على جهة. بعد ثلاث دورات كاملين، اللّي عندو كثر نقاط يربح. إذا تعادلتو فالمركز اللّول، تربحو مع بعض."
+        ]
+      ]
+    },
+    {
+      "id": "souk",
+      "name": "Souk",
+      "players": "2 à 5",
+      "time": "15 à 25 min",
+      "count": 54,
+      "style": "souk",
+      "price": 1550,
+      "stock": 20,
+      "active": true,
+      "description": "Des dattes de Biskra contre tes oranges ? Choisis ton lot, marchande avec tes voisins et compose les trios qui rapportent le plus.",
+      "rules": [
+        [
+          "Ouvrez le marché · حلّو السوق",
+          "Mélangez les 54 cartes, 9 exemplaires de chaque famille numérotée de 1 à 6. Distribuez 3 cartes visibles par personne. Retournez 3 autres cartes au centre et gardez le reste en pioche. ⟡ خلّطو ٥٤ كارطة، تسعود من كل نوع. الأنواع مرقّمين من ١ لـ ٦. وزّعو ثلاثة مكشوفين لكل واحد، وحلّو ثلاثة فالوسط. الباقي خلوه كومة."
+        ],
+        [
+          "Choisis ton lot · خيّر سلعتك",
+          "Le dernier à avoir fait le marché commence. À ton tour, prends 1 des 3 cartes du centre, pose-la devant toi et remplace-la aussitôt avec la pioche. Toutes les cartes des joueurs restent visibles. ⟡ اللّي راح للسوق لخر يبدا. فدورك خذ كارطة من الثلاثة، حطّها قدّامك وعمّر بلاصتها من الكومة. السلعة تاع كامل اللعّابة تبقى باينة."
+        ],
+        [
+          "Marchande en 15 secondes · ساوم في ١٥ ثانية",
+          "Tu peux proposer un seul échange à la table. Montre 1 carte et demande 1 famille en retour. Choisis parmi ceux qui acceptent et échangez aussitôt. Un refus ne coûte rien. Pas de promesse. ⟡ تقدر تعرض تبديلة وحدة. ورّي كارطة وسمّي النوع اللّي تحتاجو. خيّر واحد من اللّي قبلو وبدّلو في بلاصتكم. إذا رفضو ما تخسر والو. بلا وعود."
+        ],
+        [
+          "Six tours chacun · ستّة أدوار لكل واحد",
+          "Passe à gauche. Après 6 tours par personne, chacun a 9 cartes. Fermez le marché. Avant cela, tous les lots restent échangeables, même les trios. ⟡ دوّر على اليسار. كي يلعب كل واحد ستّ مرّات، تلقاو تسعود كارطات لكل واحد. سدّو السوق. قبلها تقدر تبدّل حتّى من الثلاثيات."
+        ],
+        [
+          "Compte tes trios · احسب الثلاثيات",
+          "Forme 3 groupes de 3 sans réutiliser de carte. Trois numéros identiques valent 5 points, trois différents valent 2 points et une paire avec un autre numéro vaut 0. Choisis le meilleur regroupement. ⟡ دير ثلاث مجموعات، كل وحدة فيها ثلاث كارطات. نفس الرقم ثلاث مرّات يجيب خمس نقاط، ثلاثة مختلفين يجيبو زوج، زوج كيف كيف مع واحد مختلف بصفر. خيّر أحسن تقسيمة."
+        ],
+        [
+          "Exemple et victoire · مثال وشكون يربح",
+          "Trois dattes et trois oranges valent 10 points. Un trio olives, figues et piments ajoute 2 points. Total 12. Le meilleur score gagne. À égalité, partagez la victoire. ⟡ ثلاث تمرات وثلاث تشينات يجيبو عشر نقاط. زيتون وكرموس وفلفل يزيدو زوج. المجموع ١٢. اللّي يجمع كثر يربح، وكاين تعادل يربحو مع بعض."
+        ]
+      ]
     }
   ],
   "demo": true,
