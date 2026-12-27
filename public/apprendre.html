@@ -1,0 +1,25 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ma première partie · NEL3BOU</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(960px,91%);font:17px/1.5 Arial,sans-serif;background:#073633;color:#fff4db}
+header,footer,.languages{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{margin:22px 0}header strong{letter-spacing:.12em;color:#ffda74}button,select{cursor:pointer;background:#fffae9;border:1px solid #07363355;border-radius:12px;color:#073633;font:700 16px Arial;min-height:44px;padding:10px 16px}
+select{max-width:100%;margin:8px 0}button[aria-pressed=true],#next,button:hover{background:#ffcf61;color:#073633}button:focus-visible,select:focus-visible{outline:3px solid #f88d45;outline-offset:3px}
+h1{font-size:clamp(32px,5vw,56px);line-height:1.04;letter-spacing:-.04em;margin:24px 0 12px}
+h2{font-size:clamp(27px,4vw,40px);margin:0 0 14px;line-height:1.13}
+section{margin:20px auto;background:#fff9eb;color:#073633;border-radius:24px;padding:clamp(18px,4vw,38px);display:grid;grid-template-columns:37% 1fr;align-items:center;gap:6%;min-height:355px}
+article{font-size:clamp(19px,2.1vw,23px)}article p{margin:0 0 14px}article button{margin:5px}
+figure{margin:0;text-align:center}.images{display:flex;justify-content:center;align-items:center}img{width:var(--w);max-height:242px;object-fit:contain;border-radius:8px;filter:drop-shadow(0 8px 6px #03241f42);transform:rotate(-5deg)}
+img+img{transform:rotate(6deg);margin-left:-5%}img:nth-child(3){transform:rotate(12deg)}
+figcaption{margin-top:22px;font-weight:bold;font-size:16px}
+progress{display:block;width:100%;height:8px;accent-color:#ffc459;margin:14px 0}output{display:block;font-size:17px;font-weight:bold}
+details{margin:28px 0 60px}summary{cursor:pointer;font-weight:bold}details div{padding:14px 0;border-bottom:1px solid #ffffff50}details p{margin:6px 0}
+[dir=rtl]{font-family:Tahoma,Arial;line-height:1.75}button:disabled{opacity:.5;cursor:default}
+@media(max-width:640px){section{display:block;min-height:0}figure{margin:0 0 20px}img{max-height:145px}figcaption{margin-top:12px}header{margin:10px 0;gap:6px}header strong{font-size:14px}h1{font-size:29px;margin:12px 0 6px}section{margin:12px 0}footer{position:sticky;bottom:0;background:#073633;padding:8px 0}button,select{font-size:15px;padding:9px 12px}.languages{gap:4px}.languages button{padding:7px;min-height:38px;font-size:14px}}
+</style></head>
+<body><header><strong>NEL3BOU　/　نلعبو</strong><div class="languages"><button id="fr" aria-pressed="true">Français</button><button id="dz" aria-pressed="false" lang="ar-DZ">الدارجة</button></div></header>
+<main><label id="label" for="game">Choisis ton jeu</label>　<select id="game"></select>
+<h1></h1><div id="info"></div><progress max="6" value="1" aria-label="Progression"></progress>
+<section aria-live="polite"><figure><div class="images"></div><figcaption></figcaption></figure><article></article></section>
+<footer><button id="prev">← Retour</button><strong id="step" dir="ltr"></strong><button id="next">Suite →</button></footer>
+<details><summary></summary><aside></aside></details></main>
+<script defer src="./apprendre.js"></script></body></html>

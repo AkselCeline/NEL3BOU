@@ -1,0 +1,48 @@
+#products .product-art{content-visibility:auto}
+#simple .stepLink{display:inline-block;background:#ffcf61;color:#092f30;border-radius:20px;padding:10px 18px;font-weight:bold;margin:0 0 22px}
+@media(max-width:740px){body #switcher button,.rules #tabs button{flex-shrink:0;min-width:78px}}
+.atelier video{aspect-ratio:16/9}
+.plateView img{height:auto}
+#products .detailLink,.atelier a{display:inline-block;font-size:15px;text-decoration:underline;text-underline-offset:4px;font-weight:700;margin-bottom:18px}
+.atelier{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+.atelier video{background:#092f30;border-radius:20px;display:block;width:100%;height:auto}
+.atelier p,.atelier summary,.atelier figcaption{line-height:1.55}.atelier figure{margin:0}.atelier figcaption{margin:12px 0}
+#simple{margin:22px auto 38px;line-height:1.48}
+#simple h3{margin:0 0 20px;font:bold clamp(24px,3vw,34px)/1.1 Arial,sans-serif;letter-spacing:-.03em}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.steps>div{background:#fffaed;color:#093334;border-radius:16px;padding:20px 22px;position:relative}
+.steps>div:nth-child(3){background:#ffe5a0}
+.steps b{position:absolute;top:17px;left:18px;background:#0e4744;color:white;font:700 13px/32px Arial;border-radius:50%;width:32px;text-align:center}
+.steps strong{display:block;font-size:18px;padding-left:42px}
+.steps p{margin:12px 0 0;font-size:16px;line-height:1.55}
+.steps [dir]{font:18px/1.6 Tahoma,Arial,sans-serif}.steps [dir] p{font-size:18px}
+.steps [lang=fr]+[dir]{margin-top:14px;padding-top:10px;border-top:1px solid #14453533}
+[data-language=fr] :is(#simple,.learn) [lang=ar-DZ],#simple[data-language=fr] [lang=ar-DZ],.learn[data-language=fr] [lang=ar-DZ],
+.learn[data-language=dz] [lang=fr],#simple[data-language=dz] [lang=fr]{display:none}
+.learn[data-language=dz] .steps [dir],#simple[data-language=dz] .steps [dir]{margin-top:0;padding-top:0;border:0}
+.check{margin:18px 0;padding:16px 0;border-block:1px solid #9db6ae77}
+.check button,.goRow button,.langbar button,.fiche .play{font:700 15px/1.25 Arial;cursor:pointer;background:transparent;color:inherit;border:1px solid #8da49e;border-radius:24px;padding:12px 17px;margin:10px 6px 0 0}
+.check [aria-pressed=true],.langbar [aria-pressed=true],.goRow button,.fiche .play{background:#ffd264;color:#092f30;border-color:#ffd264}
+.check output{display:block;margin-top:8px}.goRow a,.noticeLink{display:inline-block;margin:12px;text-decoration:underline}
+.fiche{margin:0;background:#073331;color:#fff9e9;font:17px/1.55 Arial,sans-serif}
+.fiche *{box-sizing:border-box}.fiche a{color:inherit;text-underline-offset:4px}
+.fiche header,.fiche main{width:min(1080px,90%);margin:auto}
+.fiche header,.fiche footer{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:24px 0;flex-wrap:wrap}
+.fiche .affiche{display:grid;grid-template-columns:1.65fr 1fr;align-items:center;gap:6%;padding:44px 0 60px}
+.fiche .affiche img{width:85%;max-height:405px;object-fit:contain;filter:drop-shadow(12px 22px 15px #001c1a80);transform:rotate(5deg);justify-self:center}
+.fiche h1{font:900 clamp(42px,6.8vw,88px)/1 Arial;letter-spacing:-.055em;margin:20px 0;overflow-wrap:anywhere}
+.fiche small{font-weight:bold;letter-spacing:.13em;text-transform:uppercase;color:#ffd675}
+.fiche .play{display:inline-block;text-decoration:none}
+.fiche .contents{padding:24px;background:#c9ebd9;color:#092f30;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px;border-radius:16px}
+.contents p{margin:6px 0;font-size:16px}.langbar{padding:26px 0 5px}
+.fiche details{border-top:1px solid #fff4;padding:16px 0}.fiche summary{cursor:pointer;font-weight:bold}
+.fiche details [dir]{font:19px/1.65 Tahoma,Arial}.fiche details bdi{color:#ffd675;margin-inline:8px}
+.fiche button:focus-visible,.fiche a:focus-visible{outline:3px solid #e8ab57;outline-offset:3px}
+@media(max-width:740px){
+ .steps,.atelier,.fiche .contents,.fiche .affiche{grid-template-columns:1fr;gap:12px}
+ .fiche .affiche{padding:15px 0 28px}.fiche .affiche img{max-height:225px;grid-row:1;margin-bottom:18px}
+ .steps>div{padding:17px}.steps b{top:14px;left:14px}.langbar button{padding:10px;font-size:14px}
+ .fiche header{font-size:14px}.fiche header img{width:106px}
+ #regles .rulegrid #sample{order:-1}
+ .goRow a{margin-left:0}.fiche .noticeLink{margin-left:4px}
+}

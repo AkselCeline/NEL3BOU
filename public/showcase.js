@@ -16,7 +16,7 @@ function showcase(p){
  document.body.dataset.color=p.style
  $('.pitch h1').innerHTML=p.id==='wach'?'<span>Wach</span> <em>Teqsed ?</em>':p.id==='el3ers'?'<span>EL</span> <em>3ERS</em>':p.id==='excuses'?'1000 <em>Excuses</em>':p.name.startsWith('KORAA ')?'Koraa <em>'+esc(p.name.slice(6))+'</em>':esc(p.name)
  $('.pitch .darija').textContent=info.slogan
- $('.pitch .lead').textContent=p.description
+ $('.pitch .lead').textContent=guides[p.id]?.goal||p.description
  $('.pitch .calls').innerHTML=btn('add:'+p.id,p.stock?symbol('bag')+'Ajouter · '+amount(p.price):'Épuisé','btn lime',p.stock?'':'disabled')+btn('guide:'+p.id,symbol('play')+'Comment jouer ?','btn clear')
  $('.pitch .specs').innerHTML=[p.players+' joueurs',p.time,p.count+' cartes'].map((k,i)=>'<span>'+symbol(['users','time','deck'][i])+esc(k)+'</span>').join('')
  $('#display').setAttribute('aria-label',p.name+' · glissez ou utilisez les flèches pour tourner la boîte')

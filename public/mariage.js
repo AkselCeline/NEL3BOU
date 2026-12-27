@@ -6,18 +6,18 @@ function setupWedding(){
  document.querySelectorAll('.elLink').forEach(node=>node.hidden=false)
  stage.innerHTML=`<div class="wrap weddingInside">
  <div class="tabletop"><div class="cap">EL 3ERS · Dans la boîte</div><h2>La fête commence ici</h2>
- <button class="plateView" data-action="boardZoom" aria-label="Agrandir le plateau"><img src="/el-plateau.webp" alt="Plateau EL 3ERS, piste de 24 cases autour d’une cour de mariage algérienne"><span>⤢ &nbsp; Agrandir</span></button>
+ <button class="plateView" data-action="boardZoom" aria-label="Agrandir le plateau"><img loading="lazy" decoding="async" width="788" height="544" style="height:auto" src="/lite-el-plateau.webp" alt="Plateau EL 3ERS, piste de 24 cases autour d’une cour de mariage algérienne"><span>⤢ &nbsp; Agrandir</span></button>
  <p>Les invitations, les gâteaux, la tessdira, le cortège, la salle et le bouquet. À chaque étape, une surprise peut changer la fête.</p></div>
  <div class="figurines"><div class="cap">Choisis ton personnage</div>
  <div class="displayFig"><canvas id="figure" width="420" height="555" tabindex="0" aria-label="Tourner la figurine avec les flèches"></canvas><img id="fallbackFig" hidden alt=""><button class="spinL" aria-label="Tourner à gauche" data-action="turnPawn:-1">↶</button><button class="spinR" aria-label="Tourner à droite" data-action="turnPawn:1">↷</button></div>
- <div id="persona" aria-live="polite"></div><div class="characters">${weddingSet.roles.map(([name],i)=>btn('person:'+i,'<img alt="" src="/pion'+i+'.webp"><span>'+esc(name)+'</span>','','aria-pressed="false"')).join('')}</div>
+ <div id="persona" aria-live="polite"></div><div class="characters">${weddingSet.roles.map(([name],i)=>btn('person:'+i,'<img loading="lazy" alt="" src="/pion'+i+'.webp"><span>'+esc(name)+'</span>','','aria-pressed="false"')).join('')}</div>
  ${btn('planWedding','Essayer les 6 étapes','btn dark')}</div></div>`
  const canvas=$('#figure')
  canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);pawnDrag=[e.clientX,pawnAngle]}
  canvas.onlostpointercapture=()=>{pawnDrag=null}
  canvas.onpointermove=e=>{if(pawnDrag){pawnAngle=pawnDrag[1]+(e.clientX-pawnDrag[0])*.023;renderFigure()}}
  canvas.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();turnPawn(e.key==='ArrowRight'?1:-1)}}
- person(0)
+ const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)){observer.disconnect();person(personId)}});observer.observe(stage)
 }
 function renderFigure(){
  const canvas=$('#figure')

@@ -23,7 +23,7 @@ function gameMenu(node,action,current){
  if(node.dataset.key!==key){
   node.dataset.key=key
   node.innerHTML=games.map(p=>btn(action+':'+p.id,
-   `<img alt="" src="/${p.style}.webp"><span>${esc(p.name)}<small>${esc(collections[p.style].kind)}</small></span>`,'','aria-label="'+esc(p.name)+'"')).join('')
+   `<img decoding="async" alt="" src="/mini-${p.style}.webp"><span>${esc(p.name).replace(' ?', ' ?')}<small>${esc(collections[p.style].kind)}</small></span>`,'','aria-label="'+esc(p.name)+'"')).join('')
  }
  for(const button of node.children){
   const selected=button.dataset.action===action+':'+current.id
@@ -48,7 +48,7 @@ function stageGame(p){
  if(bg.dataset.decor!==decor){
   bg.dataset.decor=decor
   const scene=document.createElement('div')
-  scene.style.backgroundImage='url(/'+decor+'.webp)'
+  scene.style.backgroundImage='url(/lite-'+decor+'.webp)'
   bg.replaceChildren(scene)
  }
  if(!still.matches){
@@ -61,13 +61,13 @@ function stageGame(p){
 }
 function languageGuide(lang){
  if(!['both','fr','dz'].includes(lang))return
- remember('lang',lang)
+ remember('lang',lang);$('#simple').dataset.language=lang
  $('#how').dataset.language=lang
  document.querySelectorAll('.languages button').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.action==='language:'+lang)))
 }
 function guideControls(p,illustrated){
  const bilingual=!!$('#how bdi')
- const pdf=illustrated?`<a href="/regles/${p.id}.pdf" rel="noopener" target="_blank">${symbol('book')}Règles illustrées ↗</a>`:''
+ const pdf=illustrated?`<a href="/regles/${p.id}.pdf" rel="noopener" target="_blank">${symbol('book')}Notice PDF ↗</a>`:''
  $('.guideTop').innerHTML=`<div class="languages" role="group" aria-label="Langue des règles" ${bilingual?'':'hidden'}>${btn('language:both','FR + دارجة','')+btn('language:fr','Français','')+btn('language:dz','<bdi lang="ar-DZ">الدارجة</bdi>','')}</div><div>${pdf}${btn('tryGame',symbol('play')+'Essayer','trySample')}</div>`
  $('#regles').dataset.style=p.style
  $('#how').querySelectorAll('details').forEach((details,i)=>{

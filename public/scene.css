@@ -84,9 +84,9 @@ body #switcher button:hover,.rules #tabs button:hover{border-color:#ffd58688;bac
 #products .product p{margin-bottom:20px}
 #products .product .row{margin-top:auto}
 #products .product-art{background-size:cover;background-position:80% center}
-#products .el3ers.product-art{background-image:linear-gradient(120deg,#01252bb0,#071f2433),url(/terrasse.webp)}
-#products .excuses.product-art{background-image:linear-gradient(120deg,#3e15589c,#5e278b38),url(/salon.webp)}
-#products .original.product-art{background-image:linear-gradient(120deg,#125440ad,#02241835),url(/stade.webp)}
+#products .el3ers.product-art{background-image:linear-gradient(120deg,#01252bb0,#071f2433),url(/lite-terrasse.webp)}
+#products .excuses.product-art{background-image:linear-gradient(120deg,#3e15589c,#5e278b38),url(/lite-salon.webp)}
+#products .original.product-art{background-image:linear-gradient(120deg,#125440ad,#02241835),url(/lite-stade.webp)}
 #products .product-art:before{background:radial-gradient(circle at var(--shine,50%) 10%,#ffffff25,transparent 56%)}
 #jeux,#plateau,#livraison{color:#0a3738}
 .section h2{font:800 clamp(38px,4.2vw,68px)/1.08 Georgia,serif;text-transform:none;letter-spacing:-.05em}
@@ -222,10 +222,10 @@ body #switcher button:hover,.rules #tabs button:hover{border-color:#ffd58688;bac
  .reelRow{height:96px;width:98%;gap:1px}
  .reelRow .step{width:25px;border:0;background:none;padding:0}
  body[data-color] #switcher,.rules #tabs{gap:4px}
- body #switcher button,.rules #tabs button{flex:1 0 52px;font-size:10px;justify-content:flex-start;align-items:center;text-align:center;flex-direction:column;padding:6px 1px 5px;gap:5px;border-radius:9px}
+ body #switcher button,.rules #tabs button{flex:1 0 84px;font-size:12px;justify-content:flex-start;align-items:center;text-align:center;flex-direction:column;padding:6px 1px 5px;gap:5px;border-radius:9px}
  #switcher button img,#tabs button img{width:27px}
  #switcher button small,#tabs button small{display:none}
- #switcher button span,#tabs button span{max-width:65px;line-height:1.11;overflow-wrap:anywhere}
+ #switcher button span,#tabs button span{max-width:80px;line-height:1.15;overflow-wrap:anywhere}
  #regles #tabs{margin:11px -4px 8px}
  #regles .rulegrid{display:flex;flex-direction:column;gap:12px}
  #how,#sample{width:100%;min-width:0}
@@ -246,7 +246,7 @@ body #switcher button:hover,.rules #tabs button:hover{border-color:#ffd58688;bac
 @media(max-width:380px){
  .hero .calls .btn{padding:9px;font-size:12px;gap:5px}
  .hero .specs span{font-size:11px;gap:4px;padding-inline:6px}
- body #switcher button{flex-basis:47px;font-size:9.5px}
+ body #switcher button{flex-basis:78px;font-size:12px}
  .nav .word img{width:115px}
  .hero .lead{font-size:13px}
  .hero .landscape{top:121px}

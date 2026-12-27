@@ -31,11 +31,11 @@ body[data-color=original]{--beam:#159364;--stage:#033c2f;--tint:#a0f497;--lime:#
 .display .stage3.excuses .box3{transform:rotateX(var(--x)) rotateY(var(--y)) rotateZ(-6deg)}
 .display .stage3.excuses .front3{background:var(--skin) center/100% 100%}
 .excuses .spine:before{content:'1000 EXCUSES';color:var(--lime);font:5.7cqw/1.6 var(--head);background:none;text-align:center}
-.excuses .back3{background:var(--side) url(/ex-back.webp) center/100% 100%}
+.excuses .back3{background:var(--side) url(/lite-ex-back.webp) center/100% 100%}
 .excuses .back3>*{display:none}
-.excuses .card3:nth-child(1){--skin:url(/ex-d.webp)}
-.excuses .card3:nth-child(2){--skin:url(/ex-m.webp)}
-.excuses .card3:nth-child(3){--skin:url(/ex-s.webp)}
+.excuses .card3:nth-child(1){--skin:url(/lite-ex-d.webp)}
+.excuses .card3:nth-child(2){--skin:url(/lite-ex-m.webp)}
+.excuses .card3:nth-child(3){--skin:url(/lite-ex-s.webp)}
 .hero-controls{bottom:-5%;display:grid;justify-items:center;gap:10px}
 .tools3{display:flex;gap:15px;align-items:center}
 .tools3 button{color:#fff;font-size:14px;min-height:38px;display:flex;align-items:center;gap:6px}

@@ -11,9 +11,9 @@ const drawerTitle=(t,body)=>{
  drawer.scrollTop=0
 }
 function model(p,hero=false){
- return `<div class="stage3 ${p.style}" style="--skin:url(/${p.style}.webp);--side:${p.style==='wach'?'#261890':p.style==='souk'?'#a92d13':p.style==='benna'?'#03403f':p.style==='el3ers'?'#03383b':p.style==='excuses'?'#6324b6':p.style==='mercato'?'#411d84':p.style==='houma'?'#943411':'#073829'}">
+ return `<div class="stage3 ${p.style}" style="--skin:url(/lite-${p.style}.webp);--side:${p.style==='wach'?'#261890':p.style==='souk'?'#a92d13':p.style==='benna'?'#03403f':p.style==='el3ers'?'#03383b':p.style==='excuses'?'#6324b6':p.style==='mercato'?'#411d84':p.style==='houma'?'#943411':'#073829'}">
  <div class="box3"><div class="face3 front3"></div><div class="face3 spine left3"></div><div class="face3 spine right3"></div><div class="face3 top3"></div><div class="face3 bottom3"></div>
- <div class="face3 back3">${['wach','souk'].includes(p.style)?'<b>NEL3BOU</b>':p.style==='excuses'?'<b class="exLogo">1000 EXCUSES</b>':'<img src="/logo.svg" alt="KORAA">'}<strong dir="rtl" lang="ar-DZ">${collections[p.style].slogan}</strong><b>${esc(p.name)}</b><span>${p.count} cartes<br>${esc(p.players)} joueurs<br>${esc(p.time)}</span></div></div>
+ <div class="face3 back3">${['wach','souk','el3ers','benna'].includes(p.style)?'<b>NEL3BOU</b>':p.style==='excuses'?'<b class="exLogo">1000 EXCUSES</b>':'<img src="/logo.svg" alt="KORAA">'}<strong dir="rtl" lang="ar-DZ">${collections[p.style].slogan}</strong><b>${esc(p.name)}</b><span>${p.count} cartes<br>${esc(p.players)} joueurs<br>${esc(p.time)}</span></div></div>
  ${p.style==='el3ers'?'<div class="elStage"><div class="elBoard"></div><img src="/pion2.webp" alt=""><img src="/pion0.webp" alt=""><img src="/pion1.webp" alt=""><img src="/pion3.webp" alt=""></div>':'<div class="fan"><i class="card3"></i><i class="card3"></i><i class="card3"></i></div>'}</div>`
 }
 const display=$('#display')
@@ -40,7 +40,7 @@ let rival
 function challenge(){
  rival=Math.floor(Math.random()*3)
  return `<small>MERCATO &nbsp; / &nbsp; TON PREMIER TIR</small><h3 lang="ar-DZ" dir="rtl">واش هي خطّتك؟</h3><div class="matchup"><b>Attaque 5</b>contre<b>Défense 6</b></div>
- <p>Ton rival a posé sa carte face cachée. Choisis la tienne.</p><div class="plays">${moves.map((m,i)=>btn('duel:'+i,m)).join('')}</div>
+ <p>Pour marquer, ton attaque doit dépasser 6. Gagne le duel de tactiques pour passer de 5 à 8. Ton rival a choisi en secret. À toi !</p><div class="plays">${moves.map((m,i)=>btn('duel:'+i,m)).join('')}</div>
  <p class="hint">Pressing bat Relance courte, qui bat Bloc bas, qui bat Pressing.</p>`
 }
 function duel(n){
@@ -54,7 +54,7 @@ function duel(n){
 function rules(id){
  const p=product(id);if(!p)return
  gameMenu($('#tabs'),'rules',p)
- const illustrated=['wach','souk','benna','original','excuses','el3ers'].includes(id)
+ const illustrated=['houma','mercato','wach','souk','benna','original','excuses','el3ers'].includes(id)
  $('#how').innerHTML=p.rules.map(([t,s],i)=>{
   if(!s.includes(' ⟡ '))return faq(t,s,i===0)
   const [fr,dz]=s.split(' ⟡ '),[title,arab]=t.split(' · ')
@@ -73,7 +73,7 @@ function rules(id){
  $('#sample').classList.toggle('president',id==='mercato')
  $('#sample').setAttribute('aria-live','polite')
  $('#sample').innerHTML='<div class="testcard">'+content+'</div>'
- guideControls(p,illustrated)
+ simpleGuide(p);guideControls(p,illustrated)
 }
 function badge(){
  $('#badge').textContent=cart.reduce((a,i)=>a+i.qty,0)
@@ -83,25 +83,25 @@ function render(){
  cart=cart.filter(t=>product(t.id)&&Number.isInteger(t.qty)&&t.qty>0)
  badge()
  if(product('el3ers'))setupWedding()
- if(products.length){show((product('benna')||product('el3ers')||product('excuses')||products[0]).id);rules(active.id)}
+ if(products.length){show((product(new URLSearchParams(location.search).get('essai'))||product(location.hash.slice(1))||product('benna')||product('el3ers')||product('excuses')||products[0]).id);rules(active.id)}
  else{$('.showroom').hidden=true;$('#regles').hidden=true}
  $('#notice').hidden=!shop.demo
  $('#notice').textContent=shop.preview?'Avant-première · Prix indicatifs · Commandes et paiements désactivés':'Boutique en démonstration · Commandes de test uniquement · Aucun paiement réel'
- $('#products').innerHTML=orderedGames().map(p=>`<article class="product"><button class="product-art ${p.style}" data-action="preview:${p.id}" aria-label="Voir les cartes de ${esc(p.name)}">${model(p)}<span class="look">↗</span></button>
+ $('#products').innerHTML=orderedGames().map(p=>`<article class="product"><button class="product-art ${p.style}" data-action="preview:${p.id}" aria-label="Voir les cartes de ${esc(p.name)}"><span class="lazy-model" data-id="${p.id}"></span><span class="look">↗</span></button>
  <div class="between"><h3>${esc(p.name)}</h3><strong class="price">${amount(p.price)}</strong></div>
  <div class="prod-meta"><span>${esc(p.players)} joueurs</span><span>${esc(p.time)}</span><span>${p.count} cartes</span></div>
  <p>${esc(p.description)}</p>
- <div class="row">${btn('add:'+p.id,p.stock?'Ajouter au panier':'Rupture de stock','btn dark',p.stock?'':'disabled')}${btn('guide:'+p.id,'Les règles','btn outline')}</div></article>`).join('')||'<p>La collection est en préparation.</p>'
- tiltProducts();revealStore()
+ ${ficheLink(p)}<div class="row">${btn('add:'+p.id,p.stock?'Ajouter au panier':'Rupture de stock','btn dark',p.stock?'':'disabled')}${btn('guide:'+p.id,'Les règles','btn outline')}</div></article>`).join('')||'<p>La collection est en préparation.</p>'
+ lazyArt();tiltProducts();revealStore()
  if(shop.preview){
   document.querySelectorAll('[data-action="history"],a[href="/admin"]').forEach(el=>el.hidden=true)
-  $('#faq').innerHTML=faq('Puis-je commander ?','Les jeux sont en phase d’essai. Prépare ton panier pour comparer les prix. Aucune commande ni aucun paiement ne sera envoyé.',true)+faq('Dans quelles langues joue-t-on ?','Les notices illustrées de Wach Teqsed ?, Souk, BENNA, EL 3ERS, 1000 EXCUSES et KORAA Original sont disponibles en français et en darija.')
+  $('#faq').innerHTML=faq('Puis-je commander ?','Les jeux sont en phase d’essai. Prépare ton panier pour comparer les prix. Aucune commande ni aucun paiement ne sera envoyé.',true)+faq('Dans quelles langues joue-t-on ?',langues())
   return
  }
  $('#faq').innerHTML=faq('Combien coûte la livraison ?','Le tarif de base est de '+amount(shop.delivery)+'. Indique ta wilaya dans le panier pour connaître le montant applicable à ton adresse.',true)+
  faq('Comment régler ma commande ?', [shop.cash?'Règle en espèces à la réception du colis.':'',shop.transfer?'Pour BaridiMob, le bénéficiaire et son RIP apparaissent après la commande. Indique ensuite la référence de ton virement. La préparation commence après vérification.':'Le virement BaridiMob est momentanément indisponible.'].join(' '))+
  faq('Où suivre mon colis ?','Ouvre « Mes commandes » sur cet appareil, ou conserve le lien privé fourni après la commande. La boutique indique les étapes de préparation et de livraison mises à jour par le vendeur.')+
- faq('Dans quelles langues joue-t-on ?','EL 3ERS, 1000 EXCUSES et KORAA Original ont des règles illustrées en français et en darija. Pour KORAA, les questions sont en darija et les réponses ont un repère en français.')+(shop.contact?faq('Comment nous joindre ?',shop.contact):'')
+ faq('Dans quelles langues joue-t-on ?',langues())+(shop.contact?faq('Comment nous joindre ?',shop.contact):'')
 }
 const subtotal=()=>cart.reduce((a,i)=>a+i.qty*product(i.id).price,0)
 function change(id,by){
@@ -187,10 +187,10 @@ const actions={
  twistEx:()=>{$('#sample .testcard').innerHTML=exPreview(example,1)},voteEx,
  duel,again:()=>{$('#sample .testcard').innerHTML=challenge()},
  close:()=>drawer.close(),shop:()=>{drawer.close();location.hash='jeux'},basket,checkout,history:historyView,show:id=>{show(id);rules(id)},rules,
- guide:id=>{rules(id);location.hash='regles';$('#regles').scrollIntoView()},
+ guide:id=>{if(active?.id!==id)show(id);rules(id);location.hash='regles';$('#regles').scrollIntoView()},
  menu:()=>{const el=$('.mobile-links');el.hidden=!el.hidden;$('.menu').setAttribute('aria-expanded',!el.hidden)},
  rotate:()=>rotate(0,display.classList.contains('turned')?26:180),
- answer:()=>{$('#answer').hidden=!$('#answer').hidden;$('[data-action="answer"]').textContent=$('#answer').hidden?'Afficher la réponse':'Masquer la réponse'},
+ answer:()=>{$('#answer').hidden=!$('#answer').hidden;$('[data-action="answer"]').textContent=$('#answer').hidden?($('#regles').dataset.style==='houma'?'Qui gagne le duel ?':'Révéler la réponse'):'Masquer la réponse'},
  more:id=>change(id,1),less:id=>change(id,-1),add:id=>change(id,1),delete:id=>change(id,-100),
  status:i=>statusView(hist[i]),refresh:()=>statusView(keyInfo),copy:async()=>{try{await navigator.clipboard.writeText(link(keyInfo));toast('Lien copié.')}catch{prompt('Copie ce lien privé',link(keyInfo))}},
  forget:()=>{if(confirm('Supprimer ces liens de ce navigateur ? Conserve d’abord tes liens privés.')){hist=[];remember('orders',hist);historyView()}}
@@ -220,6 +220,6 @@ async function start(){
  mercatoLink()
  const m=location.hash.match(/^#suivi\/(KR-[A-F0-9]+)\/([a-f0-9]+)$/)
  if(m&&!shop.preview){window.history.replaceState(null,'','/');await statusView({id:m[1],key:m[2]})}
- else if(['#jeux','#regles','#livraison','#plateau'].includes(location.hash))$(location.hash).scrollIntoView()
+ else if(['#sample','#jeux','#regles','#livraison','#plateau'].includes(location.hash))$(location.hash).scrollIntoView()
 }
 start().catch(e=>toast(e.message))

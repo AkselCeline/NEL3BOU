@@ -7,8 +7,8 @@ body[data-color=wach] .hero .pitch h1{font-size:clamp(50px,5.75vw,94px);text-sha
 body[data-color=wach] .hero .pitch h1 em{display:block;color:#ffdd4a;white-space:nowrap}
 :is(.wach,.souk) .spine:before{content:'SOUK';background:none;text-align:center;color:#ffefb6;font:900 6.6cqw "Arial Black",Arial}
 .wach .spine:before{content:'WACH TEQSED ?';font-size:4.2cqw}
-.wach .card3:nth-child(1){--skin:url(/wach2.webp)}.wach .card3:nth-child(2){--skin:url(/wach1.webp)}.wach .card3:nth-child(3){--skin:url(/wach0.webp)}
-.souk .card3:nth-child(1){--skin:url(/souk2.webp)}.souk .card3:nth-child(2){--skin:url(/souk1.webp)}.souk .card3:nth-child(3){--skin:url(/souk0.webp)}
+.wach .card3:nth-child(1){--skin:url(/lite-wach2.webp)}.wach .card3:nth-child(2){--skin:url(/lite-wach1.webp)}.wach .card3:nth-child(3){--skin:url(/lite-wach0.webp)}
+.souk .card3:nth-child(1){--skin:url(/lite-souk2.webp)}.souk .card3:nth-child(2){--skin:url(/lite-souk1.webp)}.souk .card3:nth-child(3){--skin:url(/lite-souk0.webp)}
 #products .wach.product-art{background:radial-gradient(at 75% 35%,#9f80fa,#291690)}#products .souk.product-art{background:radial-gradient(at 75% 35%,#ffb83d,#b43410)}
 #regles[data-style=wach]{--duo:#2c1882;background:radial-gradient(ellipse at 75% 48%,#462d96,#150d38)}
 #regles[data-style=souk]{--duo:#83240e;background:radial-gradient(ellipse at 75% 48%,#ac4222,#36110b)}

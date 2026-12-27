@@ -75,24 +75,24 @@
       "description": "Annonce ton geste, cache ta tactique et fais rugir le Virage. Un duel de bluff, sans dé ni quiz.",
       "rules": [
         [
-          "Répartissez les neuf cartes",
-          "Deux équipes de 1 à 3 joueurs. Chacune prend trois tactiques et une carte Virage. Placez le mémo au centre. Tirez au sort la première attaque."
+          "Répartissez les neuf cartes · فرّقو التسع كوارط",
+          "Deux équipes de 1 à 3 joueurs. Chacune prend trois tactiques et une carte Virage. Placez le mémo au centre. Tirez au sort la première attaque. ⟡ زوج فرق، من واحد لثلاثة في كل فرقة. كل فرقة تاخذ ثلاث خطط وكارطة الفيراج. حطّو المذكّرة فالوسط وديرو القرعة على شكون يهجم اللّول."
         ],
         [
-          "Traversez quatre étapes",
-          "Alger, Oran, Constantine et Annaba. À chaque étape, alternez quatre attaques, deux par équipe. Inversez le premier attaquant à chaque étape et changez de porte-parole à chaque duel."
+          "Traversez quatre étapes · العبو في أربع مدن",
+          "Alger, Oran, Constantine et Annaba. À chaque étape, alternez quatre attaques, deux par équipe. Inversez le premier attaquant à chaque étape et changez de porte-parole à chaque duel. ⟡ الجزاير، وهران، قسنطينة وعنّابة. في كل مدينة ديرو أربع هجمات بالتناوب، زوج لكل فرقة. بدّلوا الفرقة اللّي تبدا في كل مدينة، والناطق في كل مواجهة."
         ],
         [
-          "Annoncez votre coup",
-          "Petit pont, centre ou frappe ? L’attaque annonce une tactique et peut bluffer. Les deux camps posent une carte face cachée, puis la dévoilent ensemble. Même numéro, la défense arrête le tir. Numéros différents, l’attaque marque. Reprenez vos cartes."
+          "Annoncez votre coup · أعلن على الحركة",
+          "Petit pont, centre ou frappe ? L’attaque annonce une tactique et peut bluffer. Les deux camps posent une carte face cachée, puis la dévoilent ensemble. Même numéro, la défense arrête le tir. Numéros différents, l’attaque marque. Reprenez vos cartes. ⟡ بين الرجلين، سانتر ولا تسديدة؟ الهجوم يقول واش يلعب ويقدر يبلّف. كل فرقة تحط كارطة مقلوبة، وتقلبوهم مع بعضاكم. نفس الرقم، الدفاع يحبسها. أرقام مختلفة، بونطو للهجوم. رجّعو كوارطكم."
         ],
         [
-          "Faites monter le Virage",
-          "Tournez votre carte Virage de 90° à chaque arrêt. À deux arrêts, vous gagnez une relance. Après une attaque bloquée, vous pouvez retourner le Virage pour rejouer immédiatement cette attaque. La défense garde son arrêt. Une seule relance par équipe."
+          "Faites monter le Virage · شعّل الفيراج",
+          "Tournez votre carte Virage de 90° à chaque arrêt. À deux arrêts, vous gagnez une relance. Après une attaque bloquée, vous pouvez retourner le Virage pour rejouer immédiatement cette attaque. La défense garde son arrêt. Une seule relance par équipe. ⟡ كل تصدّي دوّر كارطة الفيراج ربع دورة. بزوج تصدّيات تربح فرصة ثانية. كي يحبسولك هجمة تقدر تقلب الفيراج وتعاودها ديراكت. التصدّي يبقى محسوب للدفاع. فرصة وحدة لكل فرقة فالماتش."
         ],
         [
-          "Gagnez la finale",
-          "Additionnez les buts des quatre étapes. À égalité, jouez une attaque par équipe sans Virage. Poursuivez par paires jusqu’à la victoire."
+          "Gagnez la finale · اربح الفينال",
+          "Additionnez les buts des quatre étapes. À égalité, jouez une attaque par équipe sans Virage. Poursuivez par paires jusqu’à la victoire. ⟡ اجمعو أهداف المدن الأربعة. كي تتعادلو كل فرقة تهجم مرّة بلا فيراج. عاودو زوج هجمات كل مرّة حتى تربح فرقة."
         ]
       ]
     },
@@ -109,36 +109,36 @@
       "description": "Prends la présidence du club. Mise en secret, négocie avec tes rivaux et gagne le championnat en quatre journées.",
       "rules": [
         [
-          "Montez vos clubs",
-          "De 2 à 6 présidents autour de la table. Chaque club reçoit 12 crédits fictifs, deux juniors permanents (chacun avec 2 en attaque et 2 en défense) inscrits sur sa fiche et trois tactiques différentes. Les juniors ne se vendent pas. Mélangez séparément les 36 joueurs et les 18 Coulisses. Tirez au sort le premier capitaine. Prévoyez du papier et un crayon par club."
+          "Montez vos clubs · كوّنو النوادي",
+          "De 2 à 6 présidents autour de la table. Chaque club reçoit 12 crédits fictifs, deux juniors permanents (chacun avec 2 en attaque et 2 en défense) inscrits sur sa fiche et trois tactiques différentes. Les juniors ne se vendent pas. Mélangez séparément les 36 joueurs et les 18 Coulisses. Tirez au sort le premier capitaine. Prévoyez du papier et un crayon par club. ⟡ من زوج لستّة رؤساء. كل نادي يبدا باثناش رصيد، زوج شبّان ما يتباعوش، كل واحد فيهم عندو زوج هجوم وزوج دفاع، وثلاث خطط مختلفة. سجّلهم في ورقتك. خلّطو ٣٦ لعّاب و١٨ كواليس كل رزمة وحدها. ديرو القرعة على الكابتن اللّول. ورقة وقلم لكل نادي."
         ],
         [
-          "Ouvrez la journée",
-          "Jouez quatre journées. À partir de la deuxième, chaque club touche 3 crédits en début de journée. Retournez une carte Coulisses commune. Son texte prime sur la règle habituelle pour cette journée seulement. Si personne ne remplit sa condition, continuez. Les crédits et transferts acquis restent définitifs."
+          "Ouvrez la journée · ابداو الجولة",
+          "Jouez quatre journées. À partir de la deuxième, chaque club touche 3 crédits en début de journée. Retournez une carte Coulisses commune. Son texte prime sur la règle habituelle pour cette journée seulement. Si personne ne remplit sa condition, continuez. Les crédits et transferts acquis restent définitifs. ⟡ العبو أربع جولات. من الثانية كل نادي يدي ثلاثة رصيد قبل ما تبدا الجولة. اقلبو كارطة كواليس للجميع. كلامها يسبق القاعدة غير هذي الجولة. إذا حتى واحد ما يحقّق الشرط كمّلو عادي. الرصيد والانتقالات يبقاو."
         ],
         [
-          "Misez en secret",
-          "Exposez un joueur par club au centre. Chacun note en secret un seul numéro de joueur et une mise entière de 1 à son solde disponible, ou passe. Révélez ensemble. Par joueur, la meilleure offre valide gagne. À égalité, priorité au capitaine puis dans le sens horaire. Seuls les gagnants paient la banque. Défaussez les invendus."
+          "Misez en secret · زايدو بالخف",
+          "Exposez un joueur par club au centre. Chacun note en secret un seul numéro de joueur et une mise entière de 1 à son solde disponible, ou passe. Révélez ensemble. Par joueur, la meilleure offre valide gagne. À égalité, priorité au capitaine puis dans le sens horaire. Seuls les gagnants paient la banque. Défaussez les invendus. ⟡ حطّو فالوسط لعّاب لكل نادي. كل واحد يكتب بالخف رقم لعّاب واحد وسومة صحيحة من واحد حتى لرصيدو، ولا يفوت. بيّنو مع بعضاكم. أعلى عرض صحيح يربح اللعّاب. في التعادل الأولوية للكابتن ومن بعد مع عقارب الساعة. غير الرابحين يخلّصو البنك. نحّيو اللّي ما تباعوش."
         ],
         [
-          "Négociez pendant 60 secondes",
-          "Annoncez vos prix, bluffez et négociez. Chaque club peut conclure un seul accord avec un autre club. Vendez une recrue contre des crédits ou échangez une recrue contre une autre, avec appoint possible. Accord à haute voix, paiement immédiat en crédits entiers. Aucun prêt, aucune dette. Soldes et effectifs restent publics."
+          "Négociez pendant 60 secondes · تفاوضو في دقيقة",
+          "Annoncez vos prix, bluffez et négociez. Chaque club peut conclure un seul accord avec un autre club. Vendez une recrue contre des crédits ou échangez une recrue contre une autre, avec appoint possible. Accord à haute voix, paiement immédiat en crédits entiers. Aucun prêt, aucune dette. Soldes et effectifs restent publics. ⟡ قول سومك، بلّف وتفاوض. صفقة وحدة لكل نادي مع نادي آخر. تبيع لعّاب شريتو بالرصيد ولا تبدّلو بلعّاب آخر وتقدرو تزيدو الفرق. الاتفاق بصوت عالي والخلاص فالحين بوحدات كاملة. لا سلف لا دين. الرصيد واللعّابة باينين للجميع."
         ],
         [
-          "Choisissez vos titulaires",
-          "Alignez deux joueurs, juniors compris, face visible. Le capitaine choisit en premier, puis on tourne dans le sens horaire. Additionnez leurs attaques A et leurs défenses D. Gardez les autres sur le banc. Posez chacun une tactique face cachée et retournez-les ensemble. Cette carte sert en attaque et en défense."
+          "Choisissez vos titulaires · خيّرو الأساسيين",
+          "Alignez deux joueurs, juniors compris, face visible. Le capitaine choisit en premier, puis on tourne dans le sens horaire. Additionnez leurs attaques A et leurs défenses D. Gardez les autres sur le banc. Posez chacun une tactique face cachée et retournez-les ensemble. Cette carte sert en attaque et en défense. ⟡ الكابتن يبدا ومن بعد مع عقارب الساعة. حط زوج لعّابة مكشوفين، تقدر تدخل الشبّان. اجمع الهجوم والدفاع كل واحد وحدو. الباقي احتياط. حطّو خطّة مخبيّة واقلبوها مع بعضاكم. نفس الخطّة للهجوم والدفاع."
         ],
         [
-          "Jouez les deux duels",
-          "Journées 1 et 3, attaquez votre voisin de gauche et défendez contre celui de droite. Inversez le sens aux journées 2 et 4. À deux, ciblez toujours le même adversaire. Pressing bat Relance courte, qui bat Bloc bas, qui bat Pressing. Pour chaque tir, la tactique gagnante ajoute 3 au seul total de son club utilisé dans ce duel. Même tactique, aucun bonus."
+          "Jouez les deux duels · العبو المواجهتين",
+          "Journées 1 et 3, attaquez votre voisin de gauche et défendez contre celui de droite. Inversez le sens aux journées 2 et 4. À deux, ciblez toujours le même adversaire. Pressing bat Relance courte, qui bat Bloc bas, qui bat Pressing. Pour chaque tir, la tactique gagnante ajoute 3 au seul total de son club utilisé dans ce duel. Même tactique, aucun bonus. ⟡ في الجولة الأولى والثالثة اهجم على اللّي على يسارك ودافع ضدّ اللّي على يمينك. في الثانية والرابعة اعكسو. كي تكونو زوج نفس الخصم. الضغط يغلب الخروج القصير، الخروج القصير يغلب البلوك الهابط، والبلوك الهابط يغلب الضغط. في كل تسديدة الرابح يزيد ثلاثة غير للمجموع اللّي راه يلعب بيه. نفس الخطّة بلا زيادة."
         ],
         [
-          "Comptez les buts",
-          "Résolvez un tir par club. L’attaque doit dépasser strictement la défense adverse pour marquer un but. Sinon, arrêt. Comparez votre but marqué et votre but encaissé, même face à deux voisins différents. Une victoire vaut 3 points, un nul 1 et une défaite 0. Reprenez vos trois tactiques, gardez vos recrues et passez le brassard au voisin de gauche."
+          "Comptez les buts · احسبو الأهداف",
+          "Résolvez un tir par club. L’attaque doit dépasser strictement la défense adverse pour marquer un but. Sinon, arrêt. Comparez votre but marqué et votre but encaissé, même face à deux voisins différents. Une victoire vaut 3 points, un nul 1 et une défaite 0. Reprenez vos trois tactiques, gardez vos recrues et passez le brassard au voisin de gauche. ⟡ كل نادي يسدّد مرّة. باش تماركي لازم هجومك يفوت دفاع الخصم، وإلّا تتصدّ. قارن الهدف اللّي ماركيت باللّي دخل عليك حتى لو ضدّ زوج جيران مختلفين. الربح ثلاثة نقاط، التعادل نقطة، الخسارة صفر. رجّعو الخطط الثلاث، خلّيو اللعّابة ومرّرو الشارة لليسار."
         ],
         [
-          "Décrochez le titre",
-          "Après quatre journées, le plus grand total de points gagne. À égalité, comparez les différences de buts, puis les crédits restants. Si l’égalité persiste, partagez le titre."
+          "Décrochez le titre · اربحو اللقب",
+          "Après quatre journées, le plus grand total de points gagne. À égalité, comparez les différences de buts, puis les crédits restants. Si l’égalité persiste, partagez le titre. ⟡ بعد أربع جولات اللّي عندو نقاط كثر يربح. إذا تتعادلو شوفو فرق الأهداف ومن بعد الرصيد الباقي. إذا بقى التعادل تقاسمو اللقب."
         ]
       ]
     },
@@ -156,7 +156,7 @@
       "rules": [
         [
           "Le principe · واش نديرو؟",
-          "De 4 à 12, inventez une excuse qui explique la situation. Le plus grand total de points gagne. Avant de jouer, choisissez ensemble la formule de la page 3. ⟡ من ربعة لثناش، كل واحد يلقالنا سبّة تفسّر واش صرا. يربح اللّي يجمع نقاط كثر. قبل ما تبداو خيّرو طريقة اللعب فالصفحة الثالثة."
+          "De 4 à 12, inventez une excuse qui explique la situation. Le plus grand total de points gagne. Avant de jouer, choisissez la formule classique, express ou duo. ⟡ من ربعة لثناش، كل واحد يلقالنا سبّة تفسّر واش صرا. يربح اللّي يجمع نقاط كثر. قبل ما تبداو خيّرو العادية، الخفيفة ولا زوج بزوج."
         ],
         [
           "Trois piles · ثلاث رزمات",
