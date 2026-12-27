@@ -49,3 +49,28 @@ dialog form{float:right}dialog form button{font-size:28px;padding:2px 16px;backg
 .field .tile.selected{outline:3px solid #073c36;background:#baf282;color:#073c36}.field .tile.selected:before{content:"✓ ";font-weight:bold}
 
 h1{text-wrap:balance}.dock .row:empty{display:none}
+
+.coach{display:flex;justify-content:center;flex-wrap:wrap;border-top:1px solid #073d352b;width:100%;padding-top:7px;gap:4px}
+.dock .coach button{background:transparent;color:var(--ink);box-shadow:none;padding:6px 12px;font-size:15px;text-decoration:underline;text-underline-offset:4px;min-height:44px}
+.dock .coach button:first-child{background:#e5efdf;text-decoration:none}
+dialog p{margin-block:10px}dialog .row{margin-top:16px}
+.field,.dock{grid-template-columns:minmax(0,1fr);overflow-wrap:anywhere}
+.tile,.chip{overflow-wrap:anywhere}
+#board{scroll-margin-top:8px}
+@media(max-width:680px){
+ .head{align-items:flex-start;gap:8px}.head h1{font-size:23px}
+ .head .back{white-space:normal;display:inline-flex;align-items:center;font-size:13px;width:86px;padding:4px;flex-shrink:0;line-height:1.3}
+ .field{gap:10px;padding-block:16px}.dock{padding-bottom:10px}.dock .coach button{font-size:14px;padding:6px 9px}
+ .field button.chip{min-height:44px}.row .tile{min-width:0}
+}
+
+.ingredient{display:grid;place-items:center;gap:6px;max-width:100%}
+@media(max-width:520px){
+ [data-id=benna] .field .row:has(.ingredient){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ [data-id=benna] .field .row:has(.ingredient) .tile{padding:7px;min-height:51px;justify-items:stretch}
+ [data-id=benna] .ingredient{display:flex;font-size:clamp(12px,3.8vw,15px);gap:4px;line-height:1.2}
+ [data-id=benna] .ingredient img{width:26px;height:34px}
+ [data-id=benna] .ingredient i{width:26px;font-size:20px}
+ [data-id=benna] .row:has(.ingredient) .tile:last-child:nth-child(odd){grid-column:span 2}
+ [data-id=benna] .tile:last-child:nth-child(odd) .ingredient{justify-content:center}
+}

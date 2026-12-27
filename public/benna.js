@@ -30,7 +30,7 @@ function cookView(){
  const inventory=`<p>Ta main</p><div class="need">${hand.map(food).join('')}</div><small>La cocotte remplace un ingrédient manquant, une seule fois par plat.</small>`
  if(picked.length<2)return title+inventory+`<strong>Marché · Choisis ${2-picked.length} ingrédient${picked.length?'':'s'}</strong>
  <div class="pantry">${[...shelf].map((k,i)=>btn('cook:'+i,food(k),'',picked.includes(i)?'disabled':'')).join('')}</div>
- <p>${index===0?"Essaie Viande et Légumineuses pour servir sans échange.":"Tu pourras obtenir "+pantry[need]+" par échange."} Marché simplifié, sans renouvellement.</p>${next}`
+ <p>Le troc est facultatif. Compare les symboles de ta main à ceux du plat. Marché simplifié, sans renouvellement.</p>${next}`
  if(!result)return title+inventory+`<p>Ton voisin accepte ${pantry[offer]} contre ${pantry[need]}. L’échange est gratuit. Tu peux encore servir ce tour-ci.</p>${btn('offer:yes','Donner '+pantry[offer]+' contre '+pantry[need])} ${btn('offer:no','Refuser','btn outline')}`
  return title+inventory+(ready?btn('serve','Servir le plat · قدّم الطبق'):`<p>${deal?'Échange réussi. ':'Offre refusée. '}Il te manque encore un symbole. Essaie une autre combinaison au marché.</p>${again}`)+' '+next
 }

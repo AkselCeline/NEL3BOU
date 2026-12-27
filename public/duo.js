@@ -2,7 +2,7 @@
 // Trois cartes publiques par jeu. Les séries complètes restent dans l’atelier local.
 const duoLines=[
  ['Je suis en bas.','راني لتحت.','Devant chez toi','قدّام داركم','Encore en pyjama','ما زلت بالبيجاما'],
- ['Tu arrives tôt !','بكّرت اليوم!','Avant tout le monde','سبقت الناس كامل','Le match est fini','الماتش خلص'],
+ ['Tu arrives tôt !','بكّرت اليوم!','Avant tout le monde','سبقت الناس كامل','Le match est fini','الماتش سالا'],
  ['C’est bon comme ça.','هكدا مليح.','C’est parfait','هايل','Arrête un peu','حبس شوية']
 ]
 const lots=['Oranges','Dattes','Olives']
@@ -18,7 +18,7 @@ function voiceDemo(){
  const label=(n,v,w)=>`<b>${n}</b> ${v} <bdi dir="rtl" lang="ar-DZ">${w}</bdi>`
  return `<small>DÉCOUVERTE A/B · ESSAI ${turn+1}/3 · ${points} PT</small><h3 lang="ar-DZ" dir="rtl">${dz}</h3><p>${fr}</p>
  <div class="possibilities"><div>${label('A',a,ad)}</div><div>${label('B',b,bd)}</div></div>
- <div id="duoMove"><p>Montre les deux sens à ton partenaire. Ensuite, cache ton écran pour découvrir lequel tu dois jouer.</p>${btn('duo:secret','Voir mon intention')}</div>`
+ <div id="duoMove"><p>En découverte, montre les choix A et B. Ensuite, cache ton écran pour découvrir lequel tu dois jouer.</p>${btn('duo:secret','Voir mon intention')}</div>`
 }
 function marketDemo(){
  const {turn}=duoState

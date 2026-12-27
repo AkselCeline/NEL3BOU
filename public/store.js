@@ -40,16 +40,16 @@ let rival
 function challenge(){
  rival=Math.floor(Math.random()*3)
  return `<small>MERCATO &nbsp; / &nbsp; TON PREMIER TIR</small><h3 lang="ar-DZ" dir="rtl">واش هي خطّتك؟</h3><div class="matchup"><b>Attaque 5</b>contre<b>Défense 6</b></div>
- <p>Pour marquer, ton attaque doit dépasser 6. Gagne le duel de tactiques pour passer de 5 à 8. Ton rival a choisi en secret. À toi !</p><div class="plays">${moves.map((m,i)=>btn('duel:'+i,m)).join('')}</div>
+ <p>Pour marquer, ton attaque doit dépasser 6. Gagne le duel de tactiques pour passer de 5 à 7. Ton rival a choisi en secret. À toi !</p><div class="plays">${moves.map((m,i)=>btn('duel:'+i,m)).join('')}</div>
  <p class="hint">Pressing bat Relance courte, qui bat Bloc bas, qui bat Pressing.</p>`
 }
 function duel(n){
  const i=+n,win=(i+1)%3===rival,lose=(rival+1)%3===i
- const a=5+(win?3:0),d=6+(lose?3:0)
+ const a=5+(win?2:0),d=6+(lose?2:0)
  $('#sample .testcard').innerHTML=`<small>MERCATO &nbsp; / &nbsp; LE DUEL</small><h3>${a>d?'But ! ⚽':'Arrêt !'}</h3>
  <div class="matchup"><b>Attaque ${a}</b>contre<b>Défense ${d}</b></div>
  <p>Tu joues <b>${moves[i]}</b>. Ton rival joue <b>${moves[rival]}</b>.</p>
- <p>${win?'Ta tactique gagne. Tu ajoutes 3 à ton attaque.':lose?'Sa tactique gagne. Il ajoute 3 à sa défense.':'Même tactique. Aucun bonus.'}</p>${btn('again','Rejouer le duel')}`
+ <p>${win?'Ta tactique gagne. Tu ajoutes 2 à ton attaque.':lose?'Sa tactique gagne. Il ajoute 2 à sa défense.':'Même tactique. Aucun bonus.'}</p>${btn('again','Rejouer le duel')}`
 }
 function rules(id){
  const p=product(id);if(!p)return

@@ -110,7 +110,7 @@
       "rules": [
         [
           "Montez vos clubs · كوّنو النوادي",
-          "De 2 à 6 présidents autour de la table. Chaque club reçoit 12 crédits fictifs, deux juniors permanents (chacun avec 2 en attaque et 2 en défense) inscrits sur sa fiche et trois tactiques différentes. Les juniors ne se vendent pas. Mélangez séparément les 36 joueurs et les 18 Coulisses. Tirez au sort le premier capitaine. Prévoyez du papier et un crayon par club. ⟡ من زوج لستّة رؤساء. كل نادي يبدا باثناش رصيد، زوج شبّان ما يتباعوش، كل واحد فيهم عندو زوج هجوم وزوج دفاع، وثلاث خطط مختلفة. سجّلهم في ورقتك. خلّطو 36 لعّاب و18 كواليس كل رزمة وحدها. ديرو القرعة على الكابتن اللّول. ورقة وقلم لكل نادي."
+          "De 2 à 6 présidents autour de la table. Chaque club reçoit 12 crédits fictifs, deux juniors permanents (chacun avec 2 en attaque et 2 en défense) inscrits sur sa fiche et trois tactiques différentes. Les juniors ne se vendent pas. Mélangez séparément les 36 joueurs et les 18 Coulisses. Tirez au sort le premier capitaine. Utilisez les jetons ou notez le solde sur la fiche du club. ⟡ من زوج لستّة رؤساء. كل نادي يبدا باثناش رصيد، زوج شبّان ما يتباعوش، كل واحد فيهم عندو زوج هجوم وزوج دفاع، وثلاث خطط مختلفة. سجّلهم في ورقتك. خلّطو 36 لعّاب و18 كواليس كل رزمة وحدها. ديرو القرعة على الكابتن اللّول. استعملو القطع ولا سجّلو الرصيد فالورقة."
         ],
         [
           "Ouvrez la journée · ابداو الجولة",
@@ -130,7 +130,7 @@
         ],
         [
           "Jouez les deux duels · العبو المواجهتين",
-          "Journées 1 et 3, attaquez votre voisin de gauche et défendez contre celui de droite. Inversez le sens aux journées 2 et 4. À deux, ciblez toujours le même adversaire. Pressing bat Relance courte, qui bat Bloc bas, qui bat Pressing. Pour chaque tir, la tactique gagnante ajoute 3 au seul total de son club utilisé dans ce duel. Même tactique, aucun bonus. ⟡ في الجولة الأولى والثالثة اهجم على اللّي على يسارك ودافع ضدّ اللّي على يمينك. في الثانية والرابعة اعكسو. كي تكونو زوج نفس الخصم. الضغط يغلب الخروج القصير، الخروج القصير يغلب البلوك الهابط، والبلوك الهابط يغلب الضغط. في كل تسديدة الرابح يزيد ثلاثة غير للمجموع اللّي راه يلعب بيه. نفس الخطّة بلا زيادة."
+          "Journées 1 et 3, attaquez votre voisin de gauche et défendez contre celui de droite. Inversez le sens aux journées 2 et 4. À deux, ciblez toujours le même adversaire. Pressing bat Relance courte, qui bat Bloc bas, qui bat Pressing. Pour chaque tir, la tactique gagnante ajoute 2 au seul total de son club utilisé dans ce duel. Même tactique, aucun bonus. ⟡ في الجولة الأولى والثالثة اهجم على اللّي على يسارك ودافع ضدّ اللّي على يمينك. في الثانية والرابعة اعكسو. كي تكونو زوج نفس الخصم. الضغط يغلب الخروج القصير، الخروج القصير يغلب البلوك الهابط، والبلوك الهابط يغلب الضغط. في كل تسديدة الرابح يزيد زوج غير للمجموع اللّي راه يلعب بيه. نفس الخطّة بلا زيادة."
         ],
         [
           "Comptez les buts · احسبو الأهداف",
@@ -138,7 +138,7 @@
         ],
         [
           "Décrochez le titre · اربحو اللقب",
-          "Après quatre journées, le plus grand total de points gagne. À égalité, comparez les différences de buts, puis les crédits restants. Si l’égalité persiste, partagez le titre. ⟡ بعد أربع جولات اللّي عندو نقاط كثر يربح. إذا تتعادلو شوفو فرق الأهداف ومن بعد الرصيد الباقي. إذا بقى التعادل تقاسمو اللقب."
+          "Après quatre journées, le plus grand total de points gagne. À égalité, comparez les différences de buts, puis le nombre de buts marqués. Si l’égalité persiste, partagez le titre. ⟡ بعد أربع جولات اللّي عندو نقاط كثر يربح. إذا تتعادلو شوفو فرق الأهداف ومن بعد شكون ماركا كثر. إذا بقى التعادل تقاسمو اللقب."
         ]
       ]
     },
@@ -217,16 +217,16 @@
       "description": "Khalti débarque avec 30 invités de plus. Six imprévus, huit pièces et toute la famille à convaincre. Qui mettra le feu à la piste ?",
       "rules": [
         [
-          "Le but · الهدف",
-          "Après six imprévus, le clan le plus avancé gagne. Les pièces ne servent à départager les clans qu’à la fin. ⟡ بعد ستّة مفاجآت، يربح اللّي وصل بعيد. القطع يفرّقو بيناتكم غير كي تتعادلو فاللّخر."
+          "Deux modes · زوج طرق",
+          "Famille pour débuter, Ambiance pour ajouter pouvoirs et bonus. Après six imprévus, le clan le plus avancé gagne. Les pièces ne servent à départager les clans qu’à la fin. ⟡ ابداو بطريقة العايلة. في طريقة الجوّ زيدو القدرات والبونيس. بعد ستّة مفاجآت، يربح اللّي وصل بعيد. القطع يفرّقو بيناتكم غير كي تتعادلو فاللّخر."
         ],
         [
           "De 2 à 8 joueurs · من زوج لثمانية",
-          "Formez 2 à 4 clans de 1 ou 2. Chacun prend un personnage différent, son pion, ses cartes A, B, C et 8 pièces visibles. Pions au centre, sur le 0. ⟡ ديرو من زوج لربعة عايلات، كل وحدة فيها واحد ولا زوج. كل عايلة تدي شخصية مختلفة، البيون تاعها، الحروف الثلاثة و8 قطع باينين. حطّو البيونات فالوسط فالصفر."
+          "Formez 2 à 4 clans de 1 ou 2. Chaque clan prend son pion, ses cartes A, B, C et 8 pièces visibles. Pions au centre, sur le 0. ⟡ ديرو من زوج لربعة عايلات، كل وحدة فيها واحد ولا زوج. كل عايلة تدي البيون تاعها، الحروف الثلاثة و8 قطع باينين. حطّو البيونات فالوسط فالصفر."
         ],
         [
           "Les six piles · ستّة رزمات",
-          "Triez les 36 situations par étape et mélangez chaque pile. Gardez les 2 mémos, le reste des 36 pièces et un chrono à portée de main. Une seule carte par étape. ⟡ فرّقو الـ36 موقف على حساب المرحلة وخلّطو كل رزمة وحدها. خلّيو زوج كارطات المعاونة، باقي القطع والكرونو قدّامكم. اسحبو كارطة وحدة فكل مرحلة."
+          "Triez les 36 situations par étape et mélangez chaque pile. En Famille, rangez personnages et mémos Ambiance. Une seule carte par étape. ⟡ فرّقو الـ36 موقف على حساب المرحلة وخلّطو كل رزمة وحدها. في العايلة نحّيو الشخصيات والتذكير تاع الجوّ. اسحبو كارطة وحدة فكل مرحلة."
         ],
         [
           "À deux clans · كي تكونو زوج عايلات",
@@ -234,23 +234,23 @@
         ],
         [
           "30 secondes pour négocier · ثلاثين ثانية هدرة",
-          "Le dernier arrivé lit le problème, les trois solutions, leurs prix et le bonus. Passez la lecture à gauche au tour suivant. Négociez ou bluffez. Ni prêt, ni cadeau. ⟡ اللّي جا لخر يقرا المشكل والحلول الثلاثة، السومة والبونيس. الدور الجاي يقرا اللّي على يسارو. تقدروا تفاوضو وتبلوفيو، بلا سلف وبلا هدايا."
+          "Le dernier arrivé lit le problème, les trois solutions, leurs prix, sans le bonus du bas en Famille. Passez la lecture à gauche au tour suivant. Négociez ou bluffez. Ni prêt, ni cadeau. ⟡ اللّي جا لخر يقرا المشكل والحلول الثلاثة، السومة بلا بونيس في العايلة. الدور الجاي يقرا اللّي على يسارو. تقدروا تفاوضو وتبلوفيو، بلا سلف وبلا هدايا."
         ],
         [
           "Cachez, puis révélez · خبّيو ومن بعد ورّيو",
-          "En duo, décidez à voix basse. Posez une lettre face cachée. Retournez tout ensemble, invitée comprise. Yasmine peut réduire son prix avant le paiement. Sans assez de pièces, passez à A. ⟡ إذا كنتو زوج تشاورو بالشوية. حطّو حرف مقلوب واقلبو كامل مع بعض حتى الضيفة. ياسمين تقدر تنقّص السومة قبل الخلاص. اللّي ما يكفيهش الصرف يرجع للحرف A."
+          "En duo, décidez à voix basse. Posez une lettre face cachée. Retournez tout ensemble, invitée comprise. En Ambiance, Yasmine peut réduire son prix avant le paiement. Sans assez de pièces, passez à A. ⟡ إذا كنتو زوج تشاورو بالشوية. حطّو حرف مقلوب واقلبو كامل مع بعض حتى الضيفة. في طريقة الجوّ ياسمين تقدر تنقّص السومة قبل الخلاص. اللّي ما يكفيهش الصرف يرجع للحرف A."
         ],
         [
           "Payez et comparez · خلّصو وقارنو",
-          "Versez le prix jaune à la réserve. A vaut 1 case, B en vaut 2 et C en vaut 3. Seul sur votre lettre finale ? Ajoutez 1 case. Appliquez ensuite le bonus de la situation et les pouvoirs. ⟡ ردّو السومة اللّي فالدائرة الصفرا للصندوق. الحرف A بخانة، B بزوج وC بثلاثة. إذا كنت وحدك على حرفك زيد خانة. من بعد طبّقو بونيس الموقف والقدرات."
+          "Versez le prix jaune à la réserve. A vaut 1 case, B en vaut 2 et C en vaut 3. Seul sur votre lettre finale ? Ajoutez 1 case. En Famille, passez au déplacement sans bonus ni pouvoir. ⟡ ردّو السومة اللّي فالدائرة الصفرا للصندوق. الحرف A بخانة، B بزوج وC بثلاثة. إذا كنت وحدك على حرفك زيد خانة. في العايلة تقدّمو بلا بونيس ولا قدرات."
         ],
         [
           "Avancez une seule fois · تقدّمو مرّة وحدة",
-          "Suivez les flèches. Atteindre ou dépasser 5, 10 ou 15 rapporte 1 pièce par seuil franchi. Chaque clan garde au plus 8 pièces après tous les gains. Plusieurs pions peuvent partager une case. Reprenez vos lettres. ⟡ تبعو السهام. كي توصل ولا تفوت 5 ولا 10 ولا 15، خوذ قطعة على كل وحدة دزت عليها. بعد الربح خلّي عندك 8 قطع بالزايد. تقدرو تكونو فنفس الخانة. رجّعو حروفكم."
+          "Suivez les flèches. En Famille, ignorez les gains des cases 5, 10 et 15. Après les six tours, le plus avancé gagne, puis le plus riche à égalité. Sinon, partagez la victoire. Plusieurs pions peuvent partager une case. Reprenez vos lettres. ⟡ تبعو السهام. في العايلة ما تدي والو في 5 و10 و15. بعد 6 أدوار يربح اللّي سبق، ومن بعد اللّي عندو قطع كثر. كي تتعادلو تربحو مع بعض. تقدرو تكونو فنفس الخانة. رجّعو حروفكم."
         ],
         [
-          "Le bas de la carte · تحت فالكارطة",
-          "Le bonus concerne seulement la lettre indiquée. Une pièce ● vient de la réserve. Une étoile ★ ajoute une case. B « à plusieurs » exige au moins une autre lettre B, même celle de l’invitée. ⟡ البونيس غير للحرف المكتوب. الدائرة قطعة من الصندوق والنجمة خانة زايدة. باش تربح مع الجماعة لازم واحد آخر يختار B حتى لو كانت الضيفة."
+          "Ambiance – bonus · تحت فالكارطة",
+          "Ajoutez les règles suivantes dès le départ. Lisez et appliquez le bonus du bas seulement pour la lettre indiquée. Une pièce ● vient de la réserve. Une étoile ★ ajoute une case. B « à plusieurs » exige au moins une autre lettre B, même celle de l’invitée. ⟡ في طريقة الجوّ زيدو هاد القواعد من اللّول. اقراو البونيس غير للحرف المكتوب. الدائرة قطعة من الصندوق والنجمة خانة زايدة. باش تربح مع الجماعة لازم واحد آخر يختار B حتى لو كانت الضيفة."
         ],
         [
           "Faites le spectacle · ديرو الجوّ",
@@ -258,11 +258,11 @@
         ],
         [
           "Un pouvoir par partie · قدرة مرّة فاللعبة",
-          "Retournez le personnage après usage. Yasmine paie 2 de moins sur C à la tessdira ou au cortège. Samir récupère 2 pièces sur B ou C partagé. Zohra ajoute 1 case sur une lettre partagée. Rachid récupère 2 pièces sur A. ⟡ اقلب الشخصية كي تستعمل قدرتها. ياسمين تنحّي زوج من ثمن C فالتصديرة ولا الكورتيج. سمير يردّ زوج قطع إذا شارك B ولا C. زهرة تزيد خانة كي تشارك حرفها. رشيد يردّ زوج قطع مع A."
+          "Distribuez un personnage différent par clan. Retournez-le après usage. Yasmine paie 2 de moins sur C à la tessdira ou au cortège. Samir récupère 2 pièces sur B ou C partagé. Zohra ajoute 1 case sur une lettre partagée. Rachid récupère 2 pièces sur A. ⟡ كل عايلة تدي شخصية مختلفة. اقلب الشخصية كي تستعمل قدرتها. ياسمين تنحّي زوج من ثمن C فالتصديرة ولا الكورتيج. سمير يردّ زوج قطع إذا شارك B ولا C. زهرة تزيد خانة كي تشارك حرفها. رشيد يردّ زوج قطع مع A."
         ],
         [
           "Le bouquet · البوكي",
-          "Arrêtez les pions à 24, même en cas de dépassement. Jouez les six étapes. À égalité de cases, le clan qui a le plus de pièces gagne. Encore à égalité ? Victoire partagée. ⟡ حبّسو البيونات في 24 حتى إذا زاد الحساب. كمّلو الست مراحل. كي تتعادلو يربح اللّي عندو قطع كثر. إذا بقيتو كيف كيف تربحو مع بعض."
+          "Chaque seuil atteint ou franchi (5, 10, 15) rapporte 1 pièce. Gardez 8 pièces maximum après les gains. Arrêtez les pions à 24, même en cas de dépassement. Jouez les six étapes. À égalité de cases, le clan qui a le plus de pièces gagne. Encore à égalité ? Victoire partagée. ⟡ كي توصل ولا تفوت 5 و10 و15 دّي قطعة على كل وحدة. خلّي 8 قطع بالزايد. حبّسو البيونات في 24 حتى إذا زاد الحساب. كمّلو الست مراحل. كي تتعادلو يربح اللّي عندو قطع كثر. إذا بقيتو كيف كيف تربحو مع بعض."
         ]
       ]
     },
@@ -346,7 +346,7 @@
         ],
         [
           "Choisis le mode · خيّر الطريقة",
-          "Découverte avec A et B seulement. Classique avec A, B et C. Montre la carte. Lisez les intentions en jeu. Tire un papier en secret parmi les lettres en jeu et remets-le après le vote. ⟡ للتعلّم العبوا غير بـ A وB. في العادية زيدو C. ورّي الكارطة واقراو المعاني. اسحب حرف بالخف من الحروف اللّي تلعبو بيهم ورجّعو بعد التصويت."
+          "Découverte avec A et B seulement. Classique avec A, B et C. Montre la carte. Lisez les intentions en jeu. Tire un papier en secret parmi les lettres en jeu et remets-le après le vote. ⟡ للتعلّم العبوا غير A وB. في العادية زيدو C. ورّي الكارطة واقراو المعاني. اسحب حرف بالخف من الحروف اللّي تلعبو بيهم ورجّعو بعد التصويت."
         ],
         [
           "Fais passer le message · وصّل المعنى",
@@ -358,7 +358,7 @@
         ],
         [
           "Un exemple à quatre · مثال بأربعة",
-          "« Tu arrives tôt ! » Tu tires B et tu le dis en soupirant. Deux sur trois devinent que le match est fini. Ces deux joueurs et toi gagnez chacun 1 point. ⟡ «بكّرت اليوم!» طاحلك B وقلتها وانت تتنهّد. زوج من ثلاثة فهمو بلّي الماتش خلص. تربح نتا وهما نقطة لكل واحد."
+          "« Tu arrives tôt ! » Tu tires B et tu le dis en soupirant. Deux sur trois devinent que le match est fini. Ces deux joueurs et toi gagnez chacun 1 point. ⟡ «بكّرت اليوم!» طاحلك B وقلتها وانت تتنهّد. زوج من ثلاثة فهمو بلّي الماتش سالا. تربح نتا وهما نقطة لكل واحد."
         ],
         [
           "Qui gagne ? · شكون يربح؟",
@@ -380,7 +380,7 @@
       "rules": [
         [
           "Ouvrez le marché · حلّو السوق",
-          "Mélangez les 54 cartes, 9 exemplaires de chaque famille numérotée de 1 à 6. Distribuez 3 cartes visibles par personne. Retournez 3 autres cartes au centre et gardez le reste en pioche. ⟡ خلّطو 54 كارطة، تسعود من كل نوع. الأنواع مرقّمين من 1 لـ 6. وزّعو ثلاثة مكشوفين لكل واحد، وحلّو ثلاثة فالوسط. الباقي خلوه كومة."
+          "Mélangez les 54 cartes, 9 exemplaires de chaque famille numérotée de 1 à 6. Distribuez 3 cartes visibles par personne. Retournez 3 autres cartes au centre et gardez le reste en pioche. ⟡ خلّطو 54 كارطة، تسعود من كل نوع. الأنواع مرقّمين من 1 حتى 6. وزّعو ثلاثة مكشوفين لكل واحد، وحلّو ثلاثة فالوسط. الباقي خلوه كومة."
         ],
         [
           "Choisis ton lot · خيّر سلعتك",

@@ -1,6 +1,8 @@
 # NEL3BOU · نلعبو
 
-Vitrine de huit jeux de société algériens. Ouvrez `/partie.html#souk` pour jouer une première partie guidée en français ou en darija. Le menu donne accès aux huit jeux. Six initiations se jouent seul, Wach Teqsed ? à trois et 1000 EXCUSES à quatre autour du même écran. Les parties sont en mémoire et les règles complètes restent accessibles à tout moment. Les PDF de Mercato, Souk et Wach Teqsed ? incluent du matériel à découper.
+Huit jeux de société algériens en français et en darija. Commencez par [une partie de Souk](public/partie.html#souk). Les huit initiations proposent des indices facultatifs, un exercice de fin et une partie sans aide. La progression reste en mémoire pendant la session.
+
+Six jeux proposent un mode solo. KORAA Original permet aussi de jouer les défis chronométrés en équipe. Wach Teqsed ? se joue à 3–8 et 1000 EXCUSES à 4, en individuel ou en duos. Les notices Mercato, Souk et Wach Teqsed ? incluent du matériel à découper.
 
 ## Exécuter
 
