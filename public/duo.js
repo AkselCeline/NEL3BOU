@@ -16,7 +16,7 @@ function voiceDemo(){
  const [fr,dz,a,ad,b,bd]=duoLines[turn]
  duoState.intent=Math.random()<.5?'a':'b'
  const label=(n,v,w)=>`<b>${n}</b> ${v} <bdi dir="rtl" lang="ar-DZ">${w}</bdi>`
- return `<small>À DEUX · ESSAI ${turn+1}/3 · ${points} PT</small><h3 lang="ar-DZ" dir="rtl">${dz}</h3><p>${fr}</p>
+ return `<small>DÉCOUVERTE A/B · ESSAI ${turn+1}/3 · ${points} PT</small><h3 lang="ar-DZ" dir="rtl">${dz}</h3><p>${fr}</p>
  <div class="possibilities"><div>${label('A',a,ad)}</div><div>${label('B',b,bd)}</div></div>
  <div id="duoMove"><p>Montre les deux sens à ton partenaire. Ensuite, cache ton écran pour découvrir lequel tu dois jouer.</p>${btn('duo:secret','Voir mon intention')}</div>`
 }
@@ -24,7 +24,7 @@ function marketDemo(){
  const {turn}=duoState
  const pair=lots[turn]
  return `<small>LE SOUK · DÉFI ${turn+1}/3</small><h3 dir="rtl" lang="ar-DZ">واش تبدّل؟</h3>
- <p>Exercice de troc. Tu as déjà deux cartes « ${pair} ». Pour marquer 5 points, trouve une troisième carte identique. Choisis d’abord une carte à échanger.</p>
+ <div class="marketLots"><b>${pair}</b><b>${pair}</b><b>?</b></div><p>Exercice de troc. Tu as déjà deux cartes « ${pair} ». Pour marquer 5 points, trouve une troisième carte identique. Choisis d’abord une carte à échanger.</p>
  <div id="duoMove"><div class="marketLots">${lots.map((l,i)=>i===turn?'':btn('duo:lot'+i,`<img src="/souk${i}.webp" alt="">${l}`)).join('')}</div></div>`
 }
 function duoResult(success,description){
@@ -46,7 +46,7 @@ function duoAction(action){
   const taken=Number(action.at(-1)),desired=lots[d.turn],other=lots[3-taken-d.turn]
   const offers=[desired,other]
   if(Math.random()<.5)offers.reverse()
-  zone.innerHTML=`<p>Tu proposes « ${lots[taken]} ». Dans cet exemple, deux voisins te font une offre. Quel lot complète tes deux cartes « ${desired} » ?</p>${offers.map(x=>btn('duo:swap'+lots.indexOf(x),x)).join(' ')} ${btn('duo:pass','Refuser')}`
+  zone.innerHTML=`<p>Ta main · ${desired}, ${desired}, ${lots[taken]}</p><p>Tu proposes « ${lots[taken]} ». Dans cet exemple, deux voisins te font une offre. Quel lot complète tes deux cartes « ${desired} » ?</p>${offers.map(x=>btn('duo:swap'+lots.indexOf(x),x)).join(' ')} ${btn('duo:pass','Refuser')}`
  }else{
   const ok=action==='swap'+d.turn
   duoResult(ok,ok?'Trois cartes « '+lots[d.turn]+' » · +5 points !':'Une paire et un autre lot · 0 point. Il fallait demander « '+lots[d.turn]+' ».')

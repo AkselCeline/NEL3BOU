@@ -84,7 +84,7 @@
         ],
         [
           "Annoncez votre coup · أعلن على الحركة",
-          "Petit pont, centre ou frappe ? L’attaque annonce une tactique et peut bluffer. Les deux camps posent une carte face cachée, puis la dévoilent ensemble. Même numéro, la défense arrête le tir. Numéros différents, l’attaque marque. Reprenez vos cartes. ⟡ بين الرجلين، سانتر ولا تسديدة؟ الهجوم يقول واش يلعب ويقدر يبلّف. كل فرقة تحط كارطة مقلوبة، وتقلبوهم مع بعضاكم. نفس الرقم، الدفاع يحبسها. أرقام مختلفة، بونطو للهجوم. رجّعو كوارطكم."
+          "Petit pont, centre ou frappe ? L’attaque annonce une tactique et peut bluffer. Les deux camps posent une carte face cachée, puis la dévoilent ensemble. Même numéro, la défense arrête le tir. Numéros différents, l’attaque marque. Reprenez vos cartes. ⟡ بين الرجلين، سانتر ولا تسديدة؟ الهجوم يقول واش يلعب ويقدر يبلّف. كل فرقة تحط كارطة مقلوبة، وتقلبوهم مع بعضاكم. نفس الرقم، الدفاع يحبسها. أرقام مختلفة، هدف للهجوم. رجّعو كوارطكم."
         ],
         [
           "Faites monter le Virage · شعّل الفيراج",
@@ -110,7 +110,7 @@
       "rules": [
         [
           "Montez vos clubs · كوّنو النوادي",
-          "De 2 à 6 présidents autour de la table. Chaque club reçoit 12 crédits fictifs, deux juniors permanents (chacun avec 2 en attaque et 2 en défense) inscrits sur sa fiche et trois tactiques différentes. Les juniors ne se vendent pas. Mélangez séparément les 36 joueurs et les 18 Coulisses. Tirez au sort le premier capitaine. Prévoyez du papier et un crayon par club. ⟡ من زوج لستّة رؤساء. كل نادي يبدا باثناش رصيد، زوج شبّان ما يتباعوش، كل واحد فيهم عندو زوج هجوم وزوج دفاع، وثلاث خطط مختلفة. سجّلهم في ورقتك. خلّطو ٣٦ لعّاب و١٨ كواليس كل رزمة وحدها. ديرو القرعة على الكابتن اللّول. ورقة وقلم لكل نادي."
+          "De 2 à 6 présidents autour de la table. Chaque club reçoit 12 crédits fictifs, deux juniors permanents (chacun avec 2 en attaque et 2 en défense) inscrits sur sa fiche et trois tactiques différentes. Les juniors ne se vendent pas. Mélangez séparément les 36 joueurs et les 18 Coulisses. Tirez au sort le premier capitaine. Prévoyez du papier et un crayon par club. ⟡ من زوج لستّة رؤساء. كل نادي يبدا باثناش رصيد، زوج شبّان ما يتباعوش، كل واحد فيهم عندو زوج هجوم وزوج دفاع، وثلاث خطط مختلفة. سجّلهم في ورقتك. خلّطو 36 لعّاب و18 كواليس كل رزمة وحدها. ديرو القرعة على الكابتن اللّول. ورقة وقلم لكل نادي."
         ],
         [
           "Ouvrez la journée · ابداو الجولة",
@@ -146,9 +146,9 @@
       "id": "excuses",
       "style": "excuses",
       "name": "1000 EXCUSES",
-      "count": 200,
+      "count": 216,
       "players": "4 à 12",
-      "time": "15 à 30 min",
+      "time": "15 à 35 min",
       "price": 1800,
       "stock": 20,
       "active": true,
@@ -160,7 +160,7 @@
         ],
         [
           "Trois piles · ثلاث رزمات",
-          "Mélangez séparément les 80 situations violettes, les 100 mots jaunes et les 20 défis rouges. Préparez un chrono, du papier et un crayon. Mélangez la défausse si une pile se vide. ⟡ خلّطو كل رزمة وحدها. 80 موقف بالموف، 100 كلمة بالصفر و20 تحدّي بالحمر. وجّدو كرونو وورقة وقلم. كي تفرغ رزمة عاودو خلّطو كارطاتها اللّي لعبتو بيهم."
+          "Mélangez séparément les 80 situations violettes, les 100 mots jaunes et les 36 défis rouges. Préparez un chrono, du papier et un crayon. Mélangez la défausse si une pile se vide. ⟡ خلّطو كل رزمة وحدها. 80 موقف بالموف، 100 كلمة بالصفر و36 تحدّي بالحمر. وجّدو كرونو وورقة وقلم. كي تفرغ رزمة عاودو خلّطو كارطاتها اللّي لعبتو بيهم."
         ],
         [
           "Qui commence ? · شكون يبدا؟",
@@ -333,20 +333,20 @@
       "name": "Wach Teqsed ?",
       "players": "3 à 8",
       "time": "10 à 20 min",
-      "count": 36,
+      "count": 54,
       "style": "wach",
       "price": 1250,
       "stock": 20,
       "active": true,
-      "description": "« Rani l’taht ! » Devant la porte ou encore en pyjama ? Dis la même phrase avec le bon ton et fais deviner ton intention.",
+      "description": "« Rani ltaht ! » Devant la porte ou encore en pyjama ? Dis la même phrase avec le bon ton et fais deviner ton intention.",
       "rules": [
         [
           "Préparez la partie · وجّدوا رواحكم",
-          "Mélangez les 36 cartes. Prenez une pièce, du papier et un stylo. Le dernier arrivé commence. Chacun joue une fois par manche, vers la gauche. ⟡ خلّطو ٣٦ كارطة. جيبو قطعة نقدية وورقة وستيلو. اللّي جا لخر يبدا، ودورو على اليسار. كل واحد يلعب مرّة فالدورة."
+          "Mélangez les 54 cartes. Préparez trois papiers A, B, C et une feuille de score. Le dernier arrivé commence. Chacun parle une fois par manche, vers la gauche. ⟡ خلّطو 54 كارطة. وجّدو 3 وريقات A وB وC وورقة للنقاط. اللّي جا لخر يبدا، كل واحد يلعب مرّة فالدورة على اليسار."
         ],
         [
-          "Deux sens possibles · زوج معاني",
-          "Montre la carte. Lisez la phrase et les deux intentions. Lance la pièce en secret sous ta main. Face donne A, pile donne B. Garde-la cachée pour vérifier le vote. ⟡ ورّي الكارطة واقراو الجملة والزوج معاني. ارمي القطعة وخبّيها تحت يدك. الوجه هو A والظهر هو B. خلّيها مخبّية حتّى يصوّتو."
+          "Choisis le mode · خيّر الطريقة",
+          "Découverte avec A et B seulement. Classique avec A, B et C. Montre la carte. Lisez les intentions en jeu. Tire un papier en secret parmi les lettres en jeu et remets-le après le vote. ⟡ للتعلّم العبوا غير بـ A وB. في العادية زيدو C. ورّي الكارطة واقراو المعاني. اسحب حرف بالخف من الحروف اللّي تلعبو بيهم ورجّعو بعد التصويت."
         ],
         [
           "Fais passer le message · وصّل المعنى",
@@ -354,7 +354,7 @@
         ],
         [
           "Votez ensemble · صوّتو مع بعض",
-          "À trois, les autres montrent en même temps 1 doigt pour A ou 2 pour B. Dévoile la pièce. Chaque bonne réponse vaut 1 point. Tu marques 1 point si au moins la moitié des autres trouvent. ⟡ كي توصلو لثلاثة، الباقي يورّيو صبع لـ A ولا زوج لـ B مع بعض. اكشف القطعة. كل واحد صاب يربح نقطة. ونتا تربح نقطة إذا النصّ ولا كثر صابو."
+          "Comptez jusqu’à trois. Les autres montrent ensemble 1, 2 ou 3 doigts pour A, B ou C. Dévoile le papier. Chaque bonne réponse vaut 1 point. Tu marques 1 point si au moins la moitié des autres trouvent. ⟡ عدّو حتى 3. الباقي يورّيو 1 ولا 2 ولا 3 صباع مع بعض على حساب الحرف. بيّن الورقة. كل واحد صاب يربح نقطة. ونتا تربح نقطة إذا النصّ ولا كثر صابو."
         ],
         [
           "Un exemple à quatre · مثال بأربعة",
@@ -380,14 +380,14 @@
       "rules": [
         [
           "Ouvrez le marché · حلّو السوق",
-          "Mélangez les 54 cartes, 9 exemplaires de chaque famille numérotée de 1 à 6. Distribuez 3 cartes visibles par personne. Retournez 3 autres cartes au centre et gardez le reste en pioche. ⟡ خلّطو ٥٤ كارطة، تسعود من كل نوع. الأنواع مرقّمين من ١ لـ ٦. وزّعو ثلاثة مكشوفين لكل واحد، وحلّو ثلاثة فالوسط. الباقي خلوه كومة."
+          "Mélangez les 54 cartes, 9 exemplaires de chaque famille numérotée de 1 à 6. Distribuez 3 cartes visibles par personne. Retournez 3 autres cartes au centre et gardez le reste en pioche. ⟡ خلّطو 54 كارطة، تسعود من كل نوع. الأنواع مرقّمين من 1 لـ 6. وزّعو ثلاثة مكشوفين لكل واحد، وحلّو ثلاثة فالوسط. الباقي خلوه كومة."
         ],
         [
           "Choisis ton lot · خيّر سلعتك",
           "Le dernier à avoir fait le marché commence. À ton tour, prends 1 des 3 cartes du centre, pose-la devant toi et remplace-la aussitôt avec la pioche. Toutes les cartes des joueurs restent visibles. ⟡ اللّي راح للسوق لخر يبدا. فدورك خذ كارطة من الثلاثة، حطّها قدّامك وعمّر بلاصتها من الكومة. السلعة تاع كامل اللعّابة تبقى باينة."
         ],
         [
-          "Marchande en 15 secondes · ساوم في ١٥ ثانية",
+          "Marchande en 15 secondes · ساوم في 15 ثانية",
           "Tu peux proposer un seul échange à la table. Montre 1 carte et demande 1 famille en retour. Choisis parmi ceux qui acceptent et échangez aussitôt. Un refus ne coûte rien. Pas de promesse. ⟡ تقدر تعرض تبديلة وحدة. ورّي كارطة وسمّي النوع اللّي تحتاجو. خيّر واحد من اللّي قبلو وبدّلو في بلاصتكم. إذا رفضو ما تخسر والو. بلا وعود."
         ],
         [
@@ -400,7 +400,7 @@
         ],
         [
           "Exemple et victoire · مثال وشكون يربح",
-          "Trois dattes et trois oranges valent 10 points. Un trio olives, figues et piments ajoute 2 points. Total 12. Le meilleur score gagne. À égalité, partagez la victoire. ⟡ ثلاث تمرات وثلاث تشينات يجيبو عشر نقاط. زيتون وكرموس وفلفل يزيدو زوج. المجموع ١٢. اللّي يجمع كثر يربح، وكاين تعادل يربحو مع بعض."
+          "Trois dattes et trois oranges valent 10 points. Un trio olives, figues et piments ajoute 2 points. Total 12. Option Commande dès le départ, chacun tire en secret un numéro de 1 à 6 sans remise. Un trio identique de ce numéro rapporte 2 points de plus, une fois. Le meilleur total gagne, égalité partagée. ⟡ ثلاث تمرات وثلاث تشينات يجيبو عشر نقاط. زيتون وكرموس وفلفل يزيدو زوج. المجموع 12. في طريقة الطلبية، من اللّول كل واحد يسحب رقم بالخف من 1 حتى 6 بلا ما يرجّعو. ثلاثية من هاد النوع تزيدلك زوج نقاط مرّة وحدة. اللّي يجمع كثر يربح، التعادل تربحو مع بعض."
         ]
       ]
     }

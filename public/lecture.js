@@ -8,7 +8,7 @@ function ficheLink(p){
 }
 function simpleGuide(p){
  const el=document.querySelector('#simple')
- el.innerHTML=guides[p.id]?'<a class="stepLink" href="/apprendre.html#'+p.id+'">Apprendre pas à pas　·　خطوة بخطوة →</a>'+guides[p.id].html:''
+ el.innerHTML=guides[p.id]?'<a class="playNow" href="/partie.html#'+p.id+'">Joue ta première partie avec moi</a><a class="stepLink" href="/apprendre.html#'+p.id+'">Apprendre pas à pas　·　خطوة بخطوة →</a>'+guides[p.id].html:''
  if(el.innerHTML)el.insertAdjacentHTML('beforeend',`<div class="goRow"><button data-action="tryGame">Essayer un tour →</button><a href="${guides[p.id].url}">Voir le contenu de la boîte</a></div>`)
 }
 function lazyArt(){

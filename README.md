@@ -1,6 +1,6 @@
 # NEL3BOU · نلعبو
 
-Vitrine de huit jeux algériens. Ouvrez `/#wach` ou `/#souk` pour essayer les deux nouveaux jeux et consulter leurs notices bilingues. BENNA propose trois tours guidés et une notice illustrée en français et en darija.
+Vitrine de huit jeux de société algériens. Ouvrez `/partie.html#souk` pour jouer une première partie guidée en français ou en darija. Le menu donne accès aux huit jeux. Six initiations se jouent seul, Wach Teqsed ? à trois et 1000 EXCUSES à quatre autour du même écran. Les parties sont en mémoire et les règles complètes restent accessibles à tout moment. Les PDF de Mercato, Souk et Wach Teqsed ? incluent du matériel à découper.
 
 ## Exécuter
 

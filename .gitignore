@@ -9,6 +9,7 @@
 !/public/*.js
 !/public/index.html
 !/public/apprendre.html
+!/public/partie.html
 !/public/catalogue.json
 !/public/*.webp
 !/public/*.svg

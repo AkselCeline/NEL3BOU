@@ -18,6 +18,7 @@ function showcase(p){
  $('.pitch .darija').textContent=info.slogan
  $('.pitch .lead').textContent=guides[p.id]?.goal||p.description
  $('.pitch .calls').innerHTML=btn('add:'+p.id,p.stock?symbol('bag')+'Ajouter · '+amount(p.price):'Épuisé','btn lime',p.stock?'':'disabled')+btn('guide:'+p.id,symbol('play')+'Comment jouer ?','btn clear')
+ $('.pitch .calls').insertAdjacentHTML('beforeend',`<a class="playNow" href="/partie.html#${p.id}">Joue ta première partie avec moi</a>`)
  $('.pitch .specs').innerHTML=[p.players+' joueurs',p.time,p.count+' cartes'].map((k,i)=>'<span>'+symbol(['users','time','deck'][i])+esc(k)+'</span>').join('')
  $('#display').setAttribute('aria-label',p.name+' · glissez ou utilisez les flèches pour tourner la boîte')
 }

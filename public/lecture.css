@@ -46,3 +46,7 @@
  #regles .rulegrid #sample{order:-1}
  .goRow a{margin-left:0}.fiche .noticeLink{margin-left:4px}
 }
+
+.playNow,.pitch .calls .playNow{display:flex;align-items:center;justify-content:center;flex:1 0 100%;grid-column:1/-1;width:100%;padding:14px 12px;border-radius:14px;background:#ffe079;color:#07332e;font-size:16px;line-height:1.28;text-align:center;text-decoration:none;font-weight:850;margin:6px 0;box-sizing:border-box}.playNow:hover,.playNow:focus-visible{background:#ffcb46;text-decoration:underline}
+
+@media(max-width:680px){.pitch .calls .playNow{flex-basis:94%;width:94%;max-width:94%;margin-inline:auto}}

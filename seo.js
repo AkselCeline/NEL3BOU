@@ -5,9 +5,9 @@ const host=process.env.SITE_URL||process.env.VERCEL_PROJECT_PRODUCTION_URL||proc
 if(!host){console.log('Domaine non configuré. Liens relatifs conservés.');process.exit(0)}
 const origin=new URL(host.includes('://')?host:'https://'+host).origin
 const dir=path.join(__dirname,'public')
-const paths=['/',...fs.readdirSync(path.join(dir,'jeux')).map(s=>'/jeux/'+s+'/')]
+const paths=['/','/partie.html','/apprendre.html',...fs.readdirSync(path.join(dir,'jeux')).map(s=>'/jeux/'+s+'/')]
 for(const route of paths){
- const f=path.join(dir,route,'index.html')
+ const f=route.endsWith('.html')?path.join(dir,route):path.join(dir,route,'index.html')
  const html=fs.readFileSync(f,'utf8').replace(/(<link rel="canonical" href="|<meta (?:property="og:(?:url|image)"|name="twitter:image") content="|"(?:image|url)":")(?:https?:\/\/[^/"]+)?\//g,(_,prefix)=>prefix+origin+'/')
  fs.writeFileSync(f,html)
 }
